@@ -412,6 +412,20 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
 .cs-card .meta{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;font-weight:600;color:var(--muted)}
 .cs-card .go{color:var(--green);font-weight:700}
 .cs-more{margin-top:24px}
+/* Power BI case studies, inside the Power BI program card */
+.pbi-cs{grid-column:1 / -1;border-top:1px solid var(--line);padding-top:22px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px}
+.pbi-cs-h{grid-column:1 / -1;font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.pbi-case{display:grid;grid-template-columns:minmax(120px,190px) minmax(0,1fr);gap:16px;align-items:center;text-decoration:none;background:var(--ground);border:1px solid var(--line);border-radius:14px;padding:12px;transition:transform .15s ease,box-shadow .15s ease}
+.pbi-case:hover{transform:translateY(-2px);box-shadow:0 10px 24px color-mix(in srgb,var(--ink) 10%,transparent)}
+.pbi-case img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:10px}
+.pbi-case .t{display:grid;gap:3px}
+.pbi-case small{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.pbi-case b{font-family:var(--display);font-size:19px;line-height:1.15}
+.pbi-case .t > span{font-size:14.5px;color:var(--muted);line-height:1.4}
+.pbi-case em{font-style:normal;font-weight:700;font-size:14.5px;color:var(--green);margin-top:4px}
+.pbi-next{grid-template-columns:1fr;border-style:dashed;background:transparent}
+@media (max-width:900px){.pbi-cs{grid-template-columns:1fr}}
+@media (max-width:520px){.pbi-case{grid-template-columns:1fr}}
 </style>
 
 </head>
@@ -570,6 +584,16 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
             <button class="lvl" type="button" id="lvl-3" role="listitem" aria-expanded="false"><span class="n">L3</span><span><b>Data Visualization</b><small>Reports and dashboards people read</small><span class="more">Choosing the right visual, slicers, drill-through, bookmarks and layouts managers understand at a glance.</span></span></button>
             <button class="lvl" type="button" id="lvl-4" role="listitem" aria-expanded="false"><span class="n">L4</span><span><b>DAX Essentials</b><small>Measures, calculated columns, time intelligence</small><span class="more">CALCULATE, filter context, YTD and year-on-year comparisons, and the measures every business report needs.</span></span></button>
             <button class="lvl" type="button" id="lvl-5" role="listitem" aria-expanded="false"><span class="n">L5</span><span><b>Advanced DAX and Power BI Service</b><small>Publishing, sharing, scheduled refresh, row-level security</small><span class="more">Advanced DAX patterns, then workspaces, apps, scheduled refresh and row-level security so the right people see the right data.</span></span></button>
+          </div>
+          <div class="pbi-cs">
+            <span class="pbi-cs-h">Power BI case studies</span>
+            <a class="pbi-case" href="case-studies/power-bi-manufacturing-bridgestone-claims-dashboards.html">
+              <img loading="lazy" decoding="async" src="assets/case-studies/power-bi-manufacturing-bridgestone-video.jpg" alt="" width="1280" height="720">
+              <span class="t"><small>Bridgestone India · Manufacturing</small><b>Claims dashboards built in class</b><span>The Claims &amp; Operations team built claims, discount and trend dashboards on their own laptops.</span><em>Read case study →</em></span>
+            </a>
+            <a class="pbi-case pbi-next" href="#enquiry">
+              <span class="t"><small>Your team next?</small><b>Power BI on your own data</b><span>Training built on your reports, under NDA. Book a free 30-minute call.</span><em>Talk to Faiyaz →</em></span>
+            </a>
           </div>
         </article>
       </div>
@@ -748,9 +772,18 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
     <div class="wrap">
       <div class="sec-head">
         <h2>Copilot Case Studies</h2>
-        <p class="lead">Real results from Microsoft Copilot training: teams in banking, manufacturing and supply chain putting Copilot to work on their own processes. Client names are shared only with their permission.</p>
+        <p class="lead">Real results from Microsoft Copilot training: teams in banking, manufacturing, infrastructure and supply chain putting Copilot to work on their own processes. Client names are shared only with their permission.</p>
       </div>
       <div class="cs-cards">
+        <a class="cs-card" href="case-studies/ai-infrastructure-margdarshak-infra-copilot.html">
+          <img loading="lazy" decoding="async" src="assets/case-studies/ai-infrastructure-margdarshak-video.jpg" alt="" width="1280" height="720">
+          <div class="in">
+            <span class="kind"><img src="assets/img/copilot-logo.png" alt="" width="20" height="18">Copilot Training · Infrastructure</span>
+            <h3>Microsoft Copilot training for Margdarshak Infra, on the Basic licence</h3>
+            <p>One hands-on day for a toll-plaza O&amp;M team, ending with a risk dashboard built with Copilot.</p>
+            <div class="meta"><span>1 day</span><span>Basic licence</span><span>Video</span><span class="go">Read case study →</span></div>
+          </div>
+        </a>
         <a class="cs-card" href="case-studies/vba-macros-copilot-gst-supplier-emails/">
           <img decoding="async" src="case-studies/vba-macros-copilot-gst-supplier-emails/poster.jpg" alt="" width="1280" height="720">
           <div class="in">
@@ -769,17 +802,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
             <div class="meta"><span>Client name withheld</span><span>Video</span><span class="go">Read case study →</span></div>
           </div>
         </a>
-        <a class="cs-card" href="case-studies/ai-supply-chain-rk-foodland-copilot.html">
-          <img loading="lazy" decoding="async" src="assets/case-studies/ai-supply-chain-rk-foodland-video.jpg" alt="" width="1280" height="720">
-          <div class="in">
-            <span class="kind"><img src="assets/img/copilot-logo.png" alt="" width="20" height="18">Copilot Training · Supply Chain</span>
-            <h3>Microsoft Copilot training for RK Foodland, on the Basic licence</h3>
-            <p>Hands-on training for India's integrated food supply chain partner, built around reports, client emails, inventory data and SOPs.</p>
-            <div class="meta"><span>Basic licence</span><span>Video</span><span class="go">Read case study →</span></div>
-          </div>
-        </a>
       </div>
-      <p class="cs-more"><a class="btn btn-ghost" href="case-studies/index.html">See all Copilot case studies →</a></p>
+      <p class="cs-more"><a class="btn btn-ghost" href="case-studies/index.html">See all case studies →</a></p>
     </div>
   </section>
 

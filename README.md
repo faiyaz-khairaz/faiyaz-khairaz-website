@@ -36,5 +36,5 @@ The host must support **PHP** for the enquiry form to send emails (Hostinger, Go
 1. Name it **topic-industry-short-name**, for example `excel-manufacturing-mis-dashboards.html`, and copy an existing case study page in `case-studies/` as the starting point.
 2. Put its photos and video cover in `assets/case-studies/`, using the same name as the start of each file name.
 3. Add a card to `case-studies/index.html`. Set `data-topic` (for example `ai`, `excel`, `power-bi`) and `data-industry` (for example `banking`, `supply-chain`). If it is a new topic or industry, add a matching filter button.
-4. On the homepage, the Case Studies section shows the latest two or three. Swap the oldest card for the new one.
+4. On the homepage, the Copilot Case Studies section shows the latest three Copilot case studies: swap the oldest card for the new one. Power BI case studies go in the "Power BI case studies" strip inside the Power BI program card instead.
 5. Add the page to `sitemap.xml`.
