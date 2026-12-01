@@ -13,6 +13,10 @@ Delivers onsite across India and internationally, or live online. Signs NDAs and
 - [Advanced Excel and Dashboards](https://faiyazkhairaz.com/#programs): formulas, pivot tables, Power Query, Power Pivot, interactive dashboards, VBA macros.
 - [Power BI in five levels](https://faiyazkhairaz.com/#programs): Power Query, Data Modeling, Data Visualization, DAX Essentials, Advanced DAX and Power BI Service.
 
+## Guides
+
+- [Copilot Basic vs Premium](https://faiyazkhairaz.com/copilot-basic-vs-premium/): what Microsoft Copilot can do on the Basic licence (Copilot Chat, included with Microsoft 365) and what the Premium licence adds, with a 90-second explainer video and a free 30-minute demo for HR and L&D teams.
+
 ## Case studies
 
 - [Microsoft Copilot training for Margdarshak Infra](https://faiyazkhairaz.com/case-studies/ai-infrastructure-margdarshak-infra-copilot.html): one-day, hands-on Copilot program on the Basic licence for a toll-plaza O&M operator; the team built a management risk dashboard with Copilot.
@@ -20,6 +24,8 @@ Delivers onsite across India and internationally, or live online. Signs NDAs and
 - [VBA Macros with Copilot for Bridgestone Finance](https://faiyazkhairaz.com/case-studies/vba-macros-copilot-gst-supplier-emails/): Copilot Chat wrote a VBA macro that emails each supplier their GST invoice mismatches.
 - [Microsoft 365 Copilot enablement for a leading bank](https://faiyazkhairaz.com/case-studies/ai-banking-copilot-enablement.html): four department-wise batches on Basic and Premium licences.
 - [Microsoft Copilot training for RK Foodland](https://faiyazkhairaz.com/case-studies/ai-supply-chain-rk-foodland-copilot.html): hands-on Copilot training on the Basic licence for a food supply chain company.
+- [Copilot for Equirus Wealth](https://faiyazkhairaz.com/case-studies/ai-mutual-fund-equirus-copilot-basic-licence/): one day of Copilot Chat on the Basic licence for a mutual fund and wealth team: Search vs Chat, Notebooks, role-based agents, Pages and five executive dashboards.
+- [Copilot and Claude for Anglo-Eastern Ship Management India](https://faiyazkhairaz.com/case-studies/ai-shipping-anglo-eastern-copilot-claude.html): 100% hands-on AI training with real data and dashboards created during the program.
 - [All case studies](https://faiyazkhairaz.com/case-studies/)
 
 ## Contact

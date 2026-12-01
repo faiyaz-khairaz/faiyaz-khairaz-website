@@ -30,7 +30,7 @@
     { t: 'Check training dates', s: 'Live availability calendar', h: '/availability/' }
   ];
   var RESULTS = [
-    { t: 'Case studies', s: 'Banking, manufacturing, shipping', h: '/case-studies/' },
+    { t: 'Case studies', s: 'Copilot, Claude and Power BI results', h: '/case-studies/' },
     { t: 'Clients', s: '160+ organisations, 20 industries', h: '/#clients' },
     { t: 'Videos', s: 'Workshops and short lessons', h: '/#videos' },
     { t: 'Certifications', s: 'Microsoft and Anthropic', h: '/#certified' },
