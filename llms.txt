@@ -1,0 +1,32 @@
+# Faiyaz M Khairaz
+
+> Microsoft Certified Trainer and Freelance AI Trainer based in Mumbai, India. 22+ years of corporate training (since 2003), 83,000+ professionals trained at 160+ organisations across 20 industries, and 1,600+ Google reviews. Trains corporate teams in Microsoft Copilot (Basic and Premium licences), Claude, Advanced Excel and Power BI, with every program customised to the client's own data and work.
+
+Certifications: Microsoft Certified Trainer; Microsoft Certified: AI Transformation Leader; Microsoft Certified: AI Business Professional; Microsoft Certified: Data Analyst Associate (Power BI); Microsoft Office Specialist: Excel Expert and Excel Associate. Has completed Anthropic's courses on Claude Code, the Claude API and the Model Context Protocol. Visiting faculty at St. Xavier's College, Mumbai.
+
+Delivers onsite across India and internationally, or live online. Signs NDAs and can train on a client's own data. Offers a free 30-minute consultation.
+
+## Training programs
+
+- [Microsoft Copilot training](https://faiyazkhairaz.com/#programs): Copilot Chat (Basic licence, included with Microsoft 365, with Enterprise Data Protection) and Microsoft 365 Copilot (Premium) across Word, Excel, PowerPoint, Outlook and Teams; Search vs Chat, Notebooks, agents, Deep Reasoning; a separate track for top management.
+- [Claude for business teams](https://faiyazkhairaz.com/#programs): Claude for research, analysis, writing, reports and documents; role-based programs for HR and Finance.
+- [Advanced Excel and Dashboards](https://faiyazkhairaz.com/#programs): formulas, pivot tables, Power Query, Power Pivot, interactive dashboards, VBA macros.
+- [Power BI in five levels](https://faiyazkhairaz.com/#programs): Power Query, Data Modeling, Data Visualization, DAX Essentials, Advanced DAX and Power BI Service.
+
+## Case studies
+
+- [Microsoft Copilot training for Margdarshak Infra](https://faiyazkhairaz.com/case-studies/ai-infrastructure-margdarshak-infra-copilot.html): one-day, hands-on Copilot program on the Basic licence for a toll-plaza O&M operator; the team built a management risk dashboard with Copilot.
+- [Power BI training for Bridgestone India](https://faiyazkhairaz.com/case-studies/power-bi-manufacturing-bridgestone-claims-dashboards.html): the Claims & Operations team built claims, discount and trend dashboards in class.
+- [VBA Macros with Copilot for Bridgestone Finance](https://faiyazkhairaz.com/case-studies/vba-macros-copilot-gst-supplier-emails/): Copilot Chat wrote a VBA macro that emails each supplier their GST invoice mismatches.
+- [Microsoft 365 Copilot enablement for a leading bank](https://faiyazkhairaz.com/case-studies/ai-banking-copilot-enablement.html): four department-wise batches on Basic and Premium licences.
+- [Microsoft Copilot training for RK Foodland](https://faiyazkhairaz.com/case-studies/ai-supply-chain-rk-foodland-copilot.html): hands-on Copilot training on the Basic licence for a food supply chain company.
+- [All case studies](https://faiyazkhairaz.com/case-studies/)
+
+## Contact
+
+- Phone and WhatsApp: +91 98190 06132
+- Email: connect@faiyazkhairaz.com
+- [Enquiry form](https://faiyazkhairaz.com/#enquiry)
+- [Training availability](https://faiyazkhairaz.com/availability/)
+- Classroom centres in Mumbai: Bandra (W) and Kemps Corner – Breach Candy
+- [LinkedIn](https://www.linkedin.com/in/faiyazkhairaz-corporatetrainer)
