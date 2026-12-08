@@ -19,6 +19,7 @@ Delivers onsite across India and internationally, or live online. Signs NDAs and
 
 ## Case studies
 
+- [Microsoft 365 Copilot Premium training for Mahanagar Gas](https://faiyazkhairaz.com/case-studies/ai-energy-mahanagar-gas-copilot-premium.html): hands-on Copilot Premium workshop for a city gas distribution company; participants ran prompts, built an interactive dashboard, created Skills and built Agents that use Skills.
 - [Microsoft Copilot training for Margdarshak Infra](https://faiyazkhairaz.com/case-studies/ai-infrastructure-margdarshak-infra-copilot.html): one-day, hands-on Copilot program on the Basic licence for a toll-plaza O&M operator; the team built a management risk dashboard with Copilot.
 - [Power BI training for Bridgestone India](https://faiyazkhairaz.com/case-studies/power-bi-manufacturing-bridgestone-claims-dashboards.html): the Claims & Operations team built claims, discount and trend dashboards in class.
 - [VBA Macros with Copilot for Bridgestone Finance](https://faiyazkhairaz.com/case-studies/vba-macros-copilot-gst-supplier-emails/): Copilot Chat wrote a VBA macro that emails each supplier their GST invoice mismatches.
