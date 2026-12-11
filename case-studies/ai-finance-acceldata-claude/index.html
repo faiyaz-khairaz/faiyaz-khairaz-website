@@ -34,7 +34,8 @@
 @media (prefers-reduced-motion:reduce){.think{animation:none}}
 .flows-note{display:inline-block;margin-top:14px;font-weight:700;color:var(--green)}
 .live{margin-top:32px}
-.live-frame{position:relative;aspect-ratio:16/10;border-radius:20px;overflow:hidden;background:#05070d;border:6px solid #fff;box-shadow:0 22px 50px rgba(15,34,51,.25)}
+.live-frame{position:relative;aspect-ratio:16/9;border-radius:20px;overflow:hidden;background:#05070d;border:6px solid #fff;box-shadow:0 22px 50px rgba(15,34,51,.25)}
+.live-frame.on{aspect-ratio:16/10}
 .live-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
 .live-frame .launch{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;cursor:pointer;border:0;padding:0;background:#05070d center/cover no-repeat;color:#fff;font:inherit}
 .live-frame .launch:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,7,13,.15),rgba(5,7,13,.6))}
@@ -52,7 +53,8 @@
 .flow .node span{display:block;font-size:.9rem;color:var(--muted);margin-top:4px}
 .flow .gate{border-top-color:#f2c811;background:#fbf2d3}
 @media (max-width:900px){.flow{grid-template-columns:1fr 1fr}}
-@media (max-width:760px){.live-frame{aspect-ratio:4/5}}
+.hint-m{display:none}
+@media (max-width:760px){.live-frame{aspect-ratio:4/5}.hint-d{display:none}.hint-m{display:inline}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Claude for Finance: a 3D Collections Command Center, built with Claude for Acceldata's Finance team","author":{"@type":"Person","name":"Faiyaz M Khairaz","url":"https://faiyazkhairaz.com/"},"image":"https://faiyazkhairaz.com/case-studies/ai-finance-acceldata-claude/og.jpg","datePublished":"2026-12-11","mainEntityOfPage":"https://faiyazkhairaz.com/case-studies/ai-finance-acceldata-claude/"},{"@type":"VideoObject","name":"Claude AI Training for Finance: Acceldata, Bengaluru","description":"Highlights from Claude AI training for the Acceldata Finance team: reconciliation, Skills, Maker–Checker agents with human approval, and a 3D Collections Command Center built with Claude.","thumbnailUrl":"https://faiyazkhairaz.com/case-studies/ai-finance-acceldata-claude/poster.jpg","uploadDate":"2026-12-11","duration":"PT1M30S","contentUrl":"https://faiyazkhairaz.com/case-studies/ai-finance-acceldata-claude/claude-finance-acceldata-case-study.mp4"}]}</script>
 <link rel="stylesheet" href="/assets/nav/site-nav.css">
@@ -99,7 +101,7 @@
     <div class="live-frame" id="liveFrame">
       <button class="launch" type="button" id="launch" style="background-image:url(command-center-preview.jpg)" aria-label="Launch the interactive 3D Collections Command Center">
         <b>▶ Launch the 3D Command Center</b>
-        <span>Drag to rotate · scroll to zoom · click any tower</span>
+        <span class="hint-d">Drag to rotate · scroll to zoom · click any tower</span><span class="hint-m">Opens full screen · all numbers are fictitious</span>
       </button>
     </div>
     <div class="live-bar">
@@ -230,7 +232,7 @@ document.getElementById('launch').addEventListener('click', function () {
   f.src = 'command-center/';
   f.title = 'Interactive 3D Collections Command Center (sample data)';
   f.allow = 'fullscreen';
-  document.getElementById('liveFrame').replaceChildren(f);
+  var box = document.getElementById('liveFrame'); box.classList.add('on'); box.replaceChildren(f);
 });
 </script>
 <script src="../case-studies.js"></script>

@@ -96,11 +96,12 @@ td.n,th.n{text-align:right}
 /* Embedding on faiyazkhairaz.com: keep panels clear of each other in smaller windows */
 @media (max-width:1500px){#toolbar{left:auto;right:14px;transform:none}}
 @media (max-width:1100px){#leftcol{width:280px}#ownerPanel{left:14px;min-width:0;right:14px}}
-@media (max-width:760px){#leftcol{width:calc(100% - 28px);max-height:44%}#filters{display:none}#toolbar{top:auto;bottom:14px;left:14px;right:14px;flex-wrap:wrap;justify-content:center}#fkdemo{display:none!important}#hint{display:none}#side{width:100%}}
+@media (max-width:760px){#leftcol{width:calc(100% - 28px);max-height:44%}#filters{display:none}#toolbar{top:auto;bottom:14px;left:14px;right:14px;flex-wrap:wrap;justify-content:center}#fkdemo{display:none!important}#fkback{display:block!important}#leftcol{top:48px}#hint{display:none}#side{width:100%}}
 </style>
 </head>
 <body>
-<div id="fkdemo" style="position:fixed;top:66px;right:14px;z-index:6;display:flex;gap:10px;align-items:center;padding:7px 14px;border-radius:999px;background:rgba(242,200,17,.14);border:1px solid rgba(242,200,17,.55);color:#fdeaa0;font-size:12px;font-weight:600;white-space:nowrap">Interactive demo built with Claude · All numbers are fictitious sample data · <a href="../" target="_top" style="color:#fff">by Faiyaz M Khairaz</a></div>
+<div id="fkdemo" style="position:fixed;top:66px;right:14px;z-index:6;display:flex;gap:10px;align-items:center;padding:7px 14px;border-radius:999px;background:rgba(242,200,17,.14);border:1px solid rgba(242,200,17,.55);color:#fdeaa0;font-size:12px;font-weight:600;white-space:nowrap">Interactive demo built with Claude · All numbers are fictitious sample data · <a href="../" target="_top" style="color:#fff">by Faiyaz M Khairaz</a> · <a href="https://wa.me/919819006132?text=Hi%20Faiyaz%2C%20I%20tried%20the%20Claude%20Collections%20Command%20Center%20and%20would%20like%20to%20discuss%20training%20for%20my%20team." target="_blank" rel="noopener" style="color:#F2C811">WhatsApp +91 98190 06132</a></div>
+<a id="fkback" href="../" target="_top" style="display:none;position:fixed;top:10px;right:10px;z-index:7;background:#F2C811;color:#2A2000;font:700 12px system-ui,sans-serif;padding:7px 12px;border-radius:999px;text-decoration:none">← Case study · all numbers fictitious</a>
 <canvas id="c"></canvas>
 <div id="loading">LOADING 3D ENGINE…</div>
 
