@@ -23,7 +23,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="case-studies.css">
+<link rel="stylesheet" href="case-studies.css?v=20261211">
+<style>
+/* Slim strip: Claude for Finance live demo */
+.spot-mini{display:grid;grid-template-columns:132px minmax(0,1fr) auto;gap:16px;align-items:center;background:linear-gradient(125deg,#0A5C30 0%,#107C41 40%,#0F6CBD 100%);color:#fff;border-radius:16px;padding:10px 12px 10px 10px;margin:0 0 22px;text-decoration:none;box-shadow:0 8px 20px rgba(15,34,51,.12)}
+.spot-mini img.th{display:block;width:132px;height:74px;object-fit:cover;border-radius:10px}
+.spot-mini .tx{display:grid;gap:2px;min-width:0}
+.spot-mini .k{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#F2C811}
+.spot-mini .k img{width:16px;height:16px}
+.spot-mini b{font-family:"Bricolage Grotesque",sans-serif;font-size:17px;font-weight:700;line-height:1.25;letter-spacing:-.005em;color:#fff}
+.spot-mini small{font-size:13.5px;color:rgba(255,255,255,.85)}
+.spot-mini .cta{background:#fff;color:#0A5C30;font-weight:700;font-size:14px;padding:9px 16px;border-radius:999px;white-space:nowrap}
+@media (max-width:700px){.spot-mini{grid-template-columns:72px minmax(0,1fr)}.spot-mini img.th{width:72px;height:54px}.spot-mini .cta,.spot-mini small{display:none}}
+</style>
 <link rel="stylesheet" href="/assets/nav/site-nav.css">
 <script src="/assets/nav/site-nav.js" defer></script>
 </head>
@@ -57,15 +69,11 @@
 
 <section style="padding-top:40px">
   <div class="wrap">
-      <a class="spot" href="ai-finance-acceldata-claude/#command-center">
-        <span class="shot"><img loading="lazy" decoding="async" src="ai-finance-acceldata-claude/command-center-preview.jpg" alt="3D Collections Command Center built with Claude" width="1280" height="720"><span class="spot-play">▶ Try it live</span></span>
-        <span>
-          <span class="new"><img src="../assets/img/claude-logo.png" alt="" width="28" height="28">New · Claude for Finance</span>
-          <h2>A 3D Collections Command Center, built with Claude for Acceldata's Finance team</h2>
-          <p>We teach business flows, not just prompts: reconciliation, Skills and Maker–Checker agents with human approval. Rotate, filter and click the live AR ageing dashboard right on the page.</p>
-          <span class="go"><b>Try the live Command Center →</b><small>Sample data · fictional clients</small></span>
-        </span>
-      </a>
+    <a class="spot-mini" href="ai-finance-acceldata-claude/#command-center">
+      <img class="th" src="ai-finance-acceldata-claude/command-center-preview.jpg" alt="" width="1280" height="720" loading="lazy">
+      <span class="tx"><span class="k"><img src="../assets/img/claude-logo.png" alt="" width="16" height="16">New · Claude for Finance</span><b>Try the 3D Collections Command Center, built with Claude</b><small>Interactive demo from the Acceldata case study · all numbers are fictitious sample data</small></span>
+      <span class="cta">Try it live →</span>
+    </a>
     <div class="filters" data-group="topic" role="group" aria-label="Filter by topic">
       <span class="lbl">Topic</span>
       <button type="button" data-v="all" aria-pressed="true">All</button>
@@ -93,7 +101,7 @@
         <div class="in">
           <span class="kind"><img src="../assets/img/claude-logo.png" alt="" width="20" height="20">Claude Training · Finance</span>
           <h2>A 3D Collections Command Center, built with Claude for Acceldata's Finance team</h2>
-          <p>Business flows, not just prompts: reconciliation, Skills, Maker–Checker agents with human approval, and a live AR ageing dashboard you can try.</p>
+          <p>Business flows, not just prompts: reconciliation, Skills, Maker–Checker agents with human approval, and a live AR ageing dashboard you can try (fictitious sample data).</p>
           <div class="meta"><span>Acceldata</span><span>Live demo</span><span>Video</span><span class="go">Read case study →</span></div>
         </div>
       </a>
