@@ -19,6 +19,7 @@ Delivers onsite across India and internationally, or live online. Signs NDAs and
 
 ## Case studies
 
+- [Claude for Finance: Acceldata](https://faiyazkhairaz.com/case-studies/ai-finance-acceldata-claude/): Claude AI training for the Acceldata Finance team in Bengaluru, teaching business flows rather than just prompts: reconciliation, Skills, Maker–Checker agents with human approval, and a live 3D Collections Command Center (sample data).
 - [Microsoft 365 Copilot Premium training for Mahanagar Gas](https://faiyazkhairaz.com/case-studies/ai-energy-mahanagar-gas-copilot-premium.html): hands-on Copilot Premium workshop for a city gas distribution company; participants ran prompts, built an interactive dashboard, created Skills and built Agents that use Skills.
 - [Microsoft Copilot training for Margdarshak Infra](https://faiyazkhairaz.com/case-studies/ai-infrastructure-margdarshak-infra-copilot.html): one-day, hands-on Copilot program on the Basic licence for a toll-plaza O&M operator; the team built a management risk dashboard with Copilot.
 - [Power BI training for Bridgestone India](https://faiyazkhairaz.com/case-studies/power-bi-manufacturing-bridgestone-claims-dashboards.html): the Claims & Operations team built claims, discount and trend dashboards in class.

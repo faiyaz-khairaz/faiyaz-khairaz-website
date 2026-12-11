@@ -18,6 +18,7 @@ A single-page site: plain HTML, CSS and JavaScript, plus one PHP file for the en
 | `case-studies/vba-macros-copilot-gst-supplier-emails/` | Copilot + VBA case study in its own folder: page, video, step images, sample workbook and macro |
 | `availability/` | Training availability page: embedded Google Calendar plus a note asking clients to check with us before confirming a date |
 | `case-studies/ai-mutual-fund-equirus-copilot-basic-licence/` | Equirus Wealth Copilot (basic licence) case study in its own folder: page, video, poster, explainer images and participant dashboards |
+| `case-studies/ai-finance-acceldata-claude/` | Claude for Finance (Acceldata) case study in its own folder: page, video, poster, photos, and `command-center/`, the live 3D Collections Command Center built with Claude (sample data). The homepage and the case studies list show it in a "spotlight" banner |
 | `assets/case-studies/` | Photos and video covers used by the case studies |
 
 ## Publishing

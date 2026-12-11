@@ -432,6 +432,21 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
 .cs-card .meta{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;font-weight:600;color:var(--muted)}
 .cs-card .go{color:var(--green);font-weight:700}
 .cs-more{margin-top:24px}
+/* Spotlight: Claude for Finance live Command Center */
+.spot{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(18px,3vw,36px);align-items:center;background:linear-gradient(125deg,#0A5C30 0%,#107C41 32%,#138A67 52%,#0F6CBD 100%);color:#fff;border-radius:24px;padding:clamp(16px,2.4vw,28px);margin:0 0 28px;text-decoration:none;box-shadow:0 18px 40px rgba(15,34,51,.18)}
+.spot .shot{position:relative;border-radius:16px;overflow:hidden;border:5px solid #fff;aspect-ratio:16/9;background:#05070d}
+.spot .shot img{display:block;width:100%;height:100%;object-fit:cover}
+.spot .shot .spot-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#F2C811;color:#2A2000;font-family:var(--display);font-weight:800;font-size:clamp(14px,1.5vw,18px);padding:11px 20px;border-radius:999px;white-space:nowrap;box-shadow:0 10px 26px rgba(0,0,0,.35)}
+.spot .new{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#F2C811}
+.spot .new img{width:28px;height:28px;animation:spotThink 6s ease-in-out infinite}
+@keyframes spotThink{0%{transform:rotate(0) scale(1)}25%{transform:rotate(40deg) scale(1.08)}50%{transform:rotate(75deg) scale(.96)}75%{transform:rotate(125deg) scale(1.06)}100%{transform:rotate(180deg) scale(1)}}
+@media (prefers-reduced-motion:reduce){.spot .new img{animation:none}}
+.spot h3,.spot h2{color:#fff;font-size:clamp(24px,2.6vw,34px);margin:10px 0 10px;line-height:1.1}
+.spot p{color:rgba(255,255,255,.9);margin:0 0 14px;font-size:16px;line-height:1.5}
+.spot .go{display:inline-flex;gap:14px;flex-wrap:wrap;align-items:center;font-weight:700}
+.spot .go b{background:#fff;color:#0A5C30;padding:10px 18px;border-radius:999px}
+.spot .go small{font-size:13px;color:rgba(255,255,255,.85);font-weight:600}
+@media (max-width:860px){.spot{grid-template-columns:1fr}}
 /* Power BI case studies, inside the Power BI program card */
 .pbi-cs{grid-column:1 / -1;border-top:1px solid var(--line);padding-top:22px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px}
 .pbi-cs-h{grid-column:1 / -1;font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
@@ -600,7 +615,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
           <h3>Claude for business teams</h3>
           <p>Using Claude for research, analysis, writing and documents. Role-based programs for HR and Finance teams, alongside ChatGPT and Gemini where teams use more than one tool.</p>
           <p class="cert-note">Completed Anthropic's courses: Claude Code, Claude API, Model Context Protocol</p>
-          <p class="for"><strong>Delivered as</strong> dedicated programs for enterprise teams</p>
+          <p class="for"><strong>Delivered for</strong> Acceldata (Finance team), Anglo-Eastern</p>
+          <a class="sn-proglink" href="case-studies/ai-finance-acceldata-claude/">Claude for Finance: try the live 3D Command Center →</a>
         </article>
         <article class="prog" data-c="green">
           <div class="ico" aria-hidden="true">X</div>
@@ -819,9 +835,18 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
   <section id="case-studies">
     <div class="wrap">
       <div class="sec-head">
-        <h2>Copilot Case Studies</h2>
-        <p class="lead">Real results from Microsoft Copilot training: teams in energy, banking, mutual funds, manufacturing, infrastructure and supply chain putting Copilot to work on their own processes. Client names are shared only with their permission.</p>
+        <h2>Copilot &amp; Claude Case Studies</h2>
+        <p class="lead">Real results from Microsoft Copilot and Claude training: teams in finance, energy, banking, mutual funds, manufacturing, infrastructure and supply chain putting AI to work on their own processes. Client names are shared only with their permission.</p>
       </div>
+      <a class="spot" href="case-studies/ai-finance-acceldata-claude/#command-center">
+        <span class="shot"><img loading="lazy" decoding="async" src="case-studies/ai-finance-acceldata-claude/command-center-preview.jpg" alt="3D Collections Command Center built with Claude" width="1280" height="720"><span class="spot-play">▶ Try it live</span></span>
+        <span>
+          <span class="new"><img src="assets/img/claude-logo.png" alt="" width="28" height="28">New · Claude for Finance</span>
+          <h3>A 3D Collections Command Center, built with Claude for Acceldata's Finance team</h3>
+          <p>We teach business flows, not just prompts: reconciliation, Skills and Maker–Checker agents with human approval. Rotate, filter and click the live AR ageing dashboard right on the page.</p>
+          <span class="go"><b>Try the live Command Center →</b><small>Sample data · fictional clients</small></span>
+        </span>
+      </a>
       <div class="cs-cards">
         <a class="cs-card" href="case-studies/ai-energy-mahanagar-gas-copilot-premium.html">
           <img loading="lazy" decoding="async" src="assets/case-studies/ai-energy-mahanagar-gas-video.jpg" alt="" width="1280" height="720">

@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Claude for Finance: Acceldata Training and a 3D Collections Command Center | Faiyaz M Khairaz</title>
+<meta name="description" content="Claude AI training for the Acceldata Finance team in Bengaluru: reconciliation, Skills, Maker–Checker agents with human approval, and a 3D Collections Command Center you can try live (sample data).">
+<link rel="canonical" href="https://faiyazkhairaz.com/case-studies/ai-finance-acceldata-claude/">
+<meta name="author" content="Faiyaz M Khairaz">
+<meta name="theme-color" content="#107C41">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Faiyaz M Khairaz">
+<meta property="og:title" content="Claude for Finance: a 3D Collections Command Center, built with Claude for Acceldata's Finance team">
+<meta property="og:description" content="Case study: Claude AI training for Acceldata's Finance team in Bengaluru, with an interactive AR ageing Command Center you can try (sample data).">
+<meta property="og:url" content="https://faiyazkhairaz.com/case-studies/ai-finance-acceldata-claude/">
+<meta property="og:image" content="https://faiyazkhairaz.com/case-studies/ai-finance-acceldata-claude/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://faiyazkhairaz.com/case-studies/ai-finance-acceldata-claude/og.jpg">
+<link rel="icon" href="../../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../../assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../case-studies.css">
+<style>
+/* Page-only styles: live Command Center (hero), self-hosted video, agent flow */
+.video video{position:absolute;inset:0;width:100%;height:100%;background:#000}
+.vid-note{margin-top:10px;font-size:14px;color:var(--muted)}
+.prod.duo img{width:clamp(76px,9vw,120px)}
+.think{animation:think 6s ease-in-out infinite;transform-origin:50% 50%}
+@keyframes think{0%{transform:rotate(0) scale(1)}25%{transform:rotate(40deg) scale(1.07)}50%{transform:rotate(75deg) scale(.97)}75%{transform:rotate(125deg) scale(1.06)}100%{transform:rotate(180deg) scale(1)}}
+@media (prefers-reduced-motion:reduce){.think{animation:none}}
+.flows-note{display:inline-block;margin-top:14px;font-weight:700;color:var(--green)}
+.live{margin-top:32px}
+.live-frame{position:relative;aspect-ratio:16/10;border-radius:20px;overflow:hidden;background:#05070d;border:6px solid #fff;box-shadow:0 22px 50px rgba(15,34,51,.25)}
+.live-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.live-frame .launch{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;cursor:pointer;border:0;padding:0;background:#05070d center/cover no-repeat;color:#fff;font:inherit}
+.live-frame .launch:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,7,13,.15),rgba(5,7,13,.6))}
+.live-frame .launch b,.live-frame .launch span{position:relative}
+.live-frame .launch b{display:inline-flex;align-items:center;gap:10px;background:#f2c811;color:#2a2000;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(17px,2vw,22px);padding:14px 26px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.live-frame .launch span{font-size:14px;font-weight:600;opacity:.9}
+.live-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-top:14px}
+.live-bar .sample{font-size:14px;font-weight:600;color:#7a5200;background:#fbf2d3;border:1px solid #f0d58a;padding:7px 14px;border-radius:999px}
+.live-tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:18px}
+.live-tips div{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:15px}
+.live-tips b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:16px;margin-bottom:2px}
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:24px}
+.flow .node{background:#fff;border:1px solid var(--line);border-top:5px solid var(--green);border-radius:16px;padding:14px 16px;box-shadow:0 8px 22px rgba(16,36,26,.08)}
+.flow .node b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:1.02rem}
+.flow .node span{display:block;font-size:.9rem;color:var(--muted);margin-top:4px}
+.flow .gate{border-top-color:#f2c811;background:#fbf2d3}
+@media (max-width:900px){.flow{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){.live-frame{aspect-ratio:4/5}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Claude for Finance: a 3D Collections Command Center, built with Claude for Acceldata's Finance team","author":{"@type":"Person","name":"Faiyaz M Khairaz","url":"https://faiyazkhairaz.com/"},"image":"https://faiyazkhairaz.com/case-studies/ai-finance-acceldata-claude/og.jpg","datePublished":"2026-12-11","mainEntityOfPage":"https://faiyazkhairaz.com/case-studies/ai-finance-acceldata-claude/"},{"@type":"VideoObject","name":"Claude AI Training for Finance: Acceldata, Bengaluru","description":"Highlights from Claude AI training for the Acceldata Finance team: reconciliation, Skills, Maker–Checker agents with human approval, and a 3D Collections Command Center built with Claude.","thumbnailUrl":"https://faiyazkhairaz.com/case-studies/ai-finance-acceldata-claude/poster.jpg","uploadDate":"2026-12-11","duration":"PT1M30S","contentUrl":"https://faiyazkhairaz.com/case-studies/ai-finance-acceldata-claude/claude-finance-acceldata-case-study.mp4"}]}</script>
+<link rel="stylesheet" href="/assets/nav/site-nav.css">
+<script src="/assets/nav/site-nav.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="../../index.html"><i>FK</i>Faiyaz M Khairaz</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="../../index.html#about">About</a>
+      <a href="../../index.html#programs">Programs</a>
+      <a href="../../index.html#videos">Videos</a>
+      <a href="../index.html" aria-current="page">Case Studies</a>
+      <a href="../../index.html#clients">Clients</a>
+      <a href="../../index.html#enquiry">Enquire</a>
+    </nav>
+    <div class="top-cta"><a class="tel" href="tel:+919819006132">+91 98190 06132</a><a class="btn btn-green" href="https://wa.me/919819006132?text=Hi%20Faiyaz%2C%20I%20found%20your%20profile%20and%20would%20like%20to%20discuss%20a%20training%20program%20for%20my%20team." target="_blank" rel="noopener">WhatsApp me</a></div>
+  </div>
+</header>
+
+<main>
+<section class="cs-hero">
+  <div class="wrap">
+    <div>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="../../index.html">Home</a><span aria-hidden="true">/</span><a href="../index.html">Case Studies</a><span aria-hidden="true">/</span><span>Claude · Finance</span></nav>
+      <div class="tags"><span class="tag gold">Claude</span><span class="tag">Finance</span><span class="tag">Business workflows</span><span class="tag">Agents &amp; Skills</span><span class="tag">Live demo</span></div>
+      <h1>A 3D Collections Command Center, built with Claude: AI training for Acceldata's Finance team</h1>
+      <p class="intro">Not a prompting class. We taught business flows: Claude for reconciliation, analysis and reporting, Skills for repeatable month-end work, and Maker–Checker agents with a human approval step. The hero build is an accounts-receivable ageing Command Center you can explore right here.</p>
+    </div>
+    <figure class="prod duo"><span class="logos"><img class="think" src="../../assets/img/claude-logo.png" alt="Claude logo" width="400" height="400"></span><figcaption>Claude for Finance</figcaption></figure>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="facts">
+    <div class="fact"><b>Claude</b><span>for the Finance team, Bengaluru</span></div>
+    <div class="fact"><b>3D</b><span>Collections Command Center, live below</span></div>
+    <div class="fact"><b>Maker–Checker</b><span>agents with human approval</span></div>
+    <div class="fact"><b>Skills</b><span>for repeatable month-end work</span></div>
+  </div>
+
+  <div class="live" id="command-center">
+    <div class="live-frame" id="liveFrame">
+      <button class="launch" type="button" id="launch" style="background-image:url(command-center-preview.jpg)" aria-label="Launch the interactive 3D Collections Command Center">
+        <b>▶ Launch the 3D Command Center</b>
+        <span>Drag to rotate · scroll to zoom · click any tower</span>
+      </button>
+    </div>
+    <div class="live-bar">
+      <span class="sample">Illustrative sample data: fictional clients and invoices, not Acceldata's figures</span>
+      <a class="btn btn-green" href="command-center/" target="_blank" rel="noopener">Open full screen ↗</a>
+    </div>
+    <div class="live-tips">
+      <div><b>3D Overview</b>Each tower is a client; colour shows how overdue its invoices are.</div>
+      <div><b>Top-Down Ageing Map</b>See which ageing buckets hold the most money at a glance.</div>
+      <div><b>Owner Comparison</b>Compare account owners by open AR and overdue share.</div>
+      <div><b>Click a tower</b>Open the client, its invoices and Claude's suggested next step.</div>
+    </div>
+  </div>
+
+  <div class="video-wrap">
+    <div class="video">
+      <video controls playsinline preload="metadata" poster="poster.jpg" aria-label="Case study video: Claude AI training for the Acceldata Finance team">
+        <source src="claude-finance-acceldata-case-study.mp4" type="video/mp4">
+      </video>
+    </div>
+    <p class="vid-note">90-second highlights with music. It also works with the sound off. Figures shown are illustrative sample data.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap split">
+    <div><span class="eyebrow">The client</span><h2>Acceldata Finance team, Bengaluru</h2></div>
+    <div>
+      <p>A hands-on Claude programme for the Finance team at Acceldata in Bengaluru, built around the work a finance team does every month: reconciliations, analysis, reporting and reviews.</p>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap split">
+    <div><span class="eyebrow">The objective</span><h2>Beyond prompts, into finance workflows</h2></div>
+    <ul>
+      <li>Teach business flows, not just prompts: Claude applied end to end to real finance tasks, from reconciliation and analysis to statements, reviews and management presentations.</li>
+      <li>Show how Skills and agents make that work repeatable, with controls a finance team can trust.</li>
+      <li>Keep people in charge: nothing produced by AI is treated as approved until a human signs off.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Business flows, not just prompts</span><h2>Claude coordinating specialised finance agents</h2><p class="lead">Prompts are the starting point. The team learned to design the whole flow: a Maker–Checker design with specialised agents, and a human approval checkpoint between preparation and final approval.</p></div>
+    <div class="flow">
+      <div class="node"><b>Maker agent</b><span>Prepares reconciliation schedules, flags discrepancies, drafts reports</span></div>
+      <div class="node"><b>Reconciliation agent</b><span>Compares records, finds mismatches, summarises outstanding items</span></div>
+      <div class="node"><b>Checker agent</b><span>Reviews the maker's output and flags exceptions for human review</span></div>
+      <div class="node"><b>Reporting &amp; Review agents</b><span>Statements, summaries and draft management commentary</span></div>
+      <div class="node gate"><b>Human approval</b><span>The finance controller signs off. Nothing is auto-approved.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">What the team worked on</span><h2>From financial data to business deliverables</h2></div>
+    <div class="depts">
+      <div class="dept"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h11l-3-3M17 17H6l3 3"/></svg></span><h3>Reconciliation &amp; analysis</h3><ul><li>Book vs bank and ledger reconciliations</li><li>Exceptions and timing differences flagged</li><li>Analysis written up in plain English</li></ul></div>
+      <div class="dept" data-c="violet"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span><h3>Claude Skills</h3><ul><li>Reconciliation, analysis and reporting Skills</li><li>Data validation and management commentary</li><li>Packaged once, reused every month-end</li></ul></div>
+      <div class="dept" data-c="gold"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/></svg></span><h3>Controls built in</h3><ul><li>Maker–Checker agent design</li><li>Exceptions routed to people</li><li>Human sign-off before anything is final</li></ul></div>
+      <div class="dept" data-c="blue"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><h3>Excel &amp; PowerPoint outputs</h3><ul><li>Reconciliation workbooks and reports</li><li>Financial summaries and review documents</li><li>Management presentations</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">From the session</span><h2>Inside the training room</h2></div>
+    <div class="gal">
+      <img src="command-center-on-screen.jpg" alt="The 3D Collections Command Center on the training room screen" loading="lazy" width="960" height="1280">
+      <img src="session-hands-on-laptops.jpg" alt="Acceldata Finance team members working on their laptops during the session" loading="lazy" width="960" height="1280">
+      <img src="session-finance-team.jpg" alt="The Acceldata Finance team at the training table" loading="lazy" width="960" height="1280">
+      <img src="session-team-discussion.jpg" alt="Participants discussing an exercise during the Claude training" loading="lazy" width="960" height="1280">
+      <img src="session-training-room.jpg" alt="The training room with participants and laptops" loading="lazy" width="960" height="1280">
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">The takeaway</span><h2>AI training that goes beyond prompts</h2></div>
+    <ul class="wins">
+      <li><b>Business flows, not just prompts</b><span>Claude applied end to end to reconciliation, analysis, reporting and reviews.</span></li>
+      <li><b>Repeatable and controlled</b><span>Skills for month-end routines and Maker–Checker agents with human approval.</span></li>
+      <li><b>Something to show the CFO</b><span>A 3D Collections Command Center that turns AR ageing into a picture anyone can read.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta">
+      <div class="ph"><img src="../../assets/img/faiyaz-m-khairaz-corporate-trainer.jpg" alt="Faiyaz M Khairaz" width="170" height="170"></div>
+      <div>
+        <span class="eyebrow">Claude for your finance team?</span>
+        <h2>Let's build AI-ready finance teams around your real work</h2>
+        <p><b>Faiyaz M Khairaz</b>, Microsoft Certified Trainer and Freelance AI Trainer, with Anthropic certificates in Claude Code, the Claude API and MCP, and 22+ years in corporate training. Start with a free 30-minute consultation, then a 100% customised training proposal built on your own data, under NDA.</p>
+        <div class="row">
+          <a class="phone" href="tel:+919819006132">+91 98190 06132</a>
+          <a class="btn btn-white" href="https://wa.me/919819006132?text=Hi%20Faiyaz%2C%20I%20saw%20the%20Claude%20for%20Finance%20case%20study%20and%20would%20like%20to%20discuss%20training%20for%20my%20team." target="_blank" rel="noopener">WhatsApp me</a>
+          <a class="btn btn-outline-white" href="https://www.linkedin.com/in/faiyazkhairaz-corporatetrainer/" target="_blank" rel="noopener me">LinkedIn ↗</a>
+          <a class="btn btn-outline-white" href="../index.html">More case studies</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Faiyaz M Khairaz</span>
+    <span>Microsoft Certified Trainer and Freelance AI Trainer</span>
+    <a href="https://www.linkedin.com/in/faiyazkhairaz-corporatetrainer/" target="_blank" rel="noopener me">LinkedIn ↗</a>
+    <a href="../../index.html">Back to homepage</a>
+  </div>
+</footer>
+<a class="btn btn-green float" href="https://wa.me/919819006132?text=Hi%20Faiyaz%2C%20I%20found%20your%20profile%20and%20would%20like%20to%20discuss%20a%20training%20program%20for%20my%20team." target="_blank" rel="noopener">WhatsApp</a>
+<script>
+/* Live Command Center: loads the 3D page only when the visitor asks for it. */
+document.getElementById('launch').addEventListener('click', function () {
+  if (window.innerWidth < 760) { window.open('command-center/', '_blank', 'noopener'); return; }
+  var f = document.createElement('iframe');
+  f.src = 'command-center/';
+  f.title = 'Interactive 3D Collections Command Center (sample data)';
+  f.allow = 'fullscreen';
+  document.getElementById('liveFrame').replaceChildren(f);
+});
+</script>
+<script src="../case-studies.js"></script>
+</body>
+</html>
