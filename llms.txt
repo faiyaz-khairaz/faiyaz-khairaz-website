@@ -19,6 +19,7 @@ Delivers onsite across India and internationally, or live online. Signs NDAs and
 
 ## Case studies
 
+- [Copilot Basic licence for a bank's Risk Management Group](https://faiyazkhairaz.com/case-studies/ai-banking-singapore-bank-rmg-copilot-basic/): hands-on Microsoft 365 Copilot Chat (Basic licence) workshop for the Risk Management Group of a leading Singaporean bank in Chennai: document cross-checks, validations, HOLD controls, prompt-library Skills and agent blueprints across seven Risk workflows.
 - [Claude for Finance: Acceldata](https://faiyazkhairaz.com/case-studies/ai-finance-acceldata-claude/): 2-day Claude AI workshop for the Acceldata Finance team in Bengaluru, teaching business flows rather than just prompts: reconciliation, Skills, Maker–Checker agents with human approval, and a live 3D Collections Command Center (all numbers are fictitious sample data).
 - [Microsoft 365 Copilot Premium training for Mahanagar Gas](https://faiyazkhairaz.com/case-studies/ai-energy-mahanagar-gas-copilot-premium.html): hands-on Copilot Premium workshop for a city gas distribution company; participants ran prompts, built an interactive dashboard, created Skills and built Agents that use Skills.
 - [Microsoft Copilot training for Margdarshak Infra](https://faiyazkhairaz.com/case-studies/ai-infrastructure-margdarshak-infra-copilot.html): one-day, hands-on Copilot program on the Basic licence for a toll-plaza O&M operator; the team built a management risk dashboard with Copilot.
