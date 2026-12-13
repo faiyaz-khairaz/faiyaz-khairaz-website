@@ -6,11 +6,11 @@
 
   /* ---------- Settings ---------- */
   var BAR = {
-    id: 'copilot-licences-2026-11',             // change the id to show a new message to everyone again
-    text: 'Copilot Basic or Premium? See what your team already has.',
-    link: '/copilot-basic-vs-premium/#video',
-    linkText: 'Watch the 90-second video →',
-    hideOn: '/copilot-basic-vs-premium/'          // no bar on the page it points to
+    id: 'why-faiyaz-ai-2026-12',                // change the id to show a new message to everyone again
+    text: 'AI training your team will use on Monday morning.',
+    link: '/why-faiyaz-ai-trainer/',
+    linkText: 'Watch the 90-second film →',
+    hideOn: '/why-faiyaz-ai-trainer/'             // no bar on the page it points to
   };
   var IMG = { copilot: '/assets/img/copilot-logo.png', featured: '/assets/img/copilot-basic-vs-premium.jpg' };
   var PHONE = '+91 98190 06132', TEL = 'tel:+919819006132';
@@ -36,6 +36,7 @@
     { t: 'Google reviews', s: '1,600+ reviews', h: REVIEWS, ext: true }
   ];
   var WHY = [
+    { t: 'Why Faiyaz for AI', s: '90-sec film: domain first, AI second', h: '/why-faiyaz-ai-trainer/' },
     { t: 'Meet Faiyaz', s: '23+ years of corporate training', h: '/#about' },
     { t: 'Certifications', s: 'Microsoft and Anthropic Academy', h: '/#certified' },
     { t: "Visiting Faculty, St. Xavier's", s: 'Xavier Institute of Communications', h: '/#certified' },
