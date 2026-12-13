@@ -30,16 +30,21 @@
     { t: 'Check training dates', s: 'Live availability calendar', h: '/availability/' }
   ];
   var RESULTS = [
-    { t: 'Case studies', s: 'Copilot, Claude and Power BI results', h: '/case-studies/' },
+    { t: 'All case studies', s: 'Copilot, Claude and Power BI', h: '/case-studies/' },
+    { t: 'Videos from sessions', s: 'Workshops and short lessons', h: '/#videos' },
     { t: 'Clients', s: '160+ organisations, 20 industries', h: '/#clients' },
-    { t: 'Videos', s: 'Workshops and short lessons', h: '/#videos' },
-    { t: 'Certifications', s: 'Microsoft and Anthropic', h: '/#certified' },
     { t: 'Google reviews', s: '1,600+ reviews', h: REVIEWS, ext: true }
+  ];
+  var WHY = [
+    { t: 'Meet Faiyaz', s: '23+ years of corporate training', h: '/#about' },
+    { t: 'Certifications', s: 'Microsoft and Anthropic Academy', h: '/#certified' },
+    { t: "Visiting Faculty, St. Xavier's", s: 'Xavier Institute of Communications', h: '/#certified' },
+    { t: 'Ways to train', s: 'Onsite workshops or classroom in Mumbai', h: '/#ways' }
   ];
   var FINDER = [
     { t: 'I need Copilot training', s: 'Basic, Premium or a mix', h: '/copilot-basic-vs-premium/', ic: '<img src="' + IMG.copilot + '" alt="">', bg: 'var(--sn-tb)' },
     { t: 'I need Excel or Power BI', s: 'From formulas to dashboards', h: '/#programs', ic: 'X', bg: 'var(--sn-tg)', fg: 'var(--sn-green)' },
-    { t: 'I want to see results', s: 'Case studies and clients', h: '/case-studies/', ic: '★', bg: 'var(--sn-tgold)', fg: '#7A5B00' },
+    { t: 'I want to see case studies', s: 'Real client results', h: '/case-studies/', ic: '★', bg: 'var(--sn-tgold)', fg: '#7A5B00' },
     { t: 'I want to check dates', s: 'Live training calendar', h: '/availability/', ic: '31', bg: 'var(--sn-tb)', fg: 'var(--sn-blue)' }
   ];
 
@@ -76,11 +81,11 @@
   nav.className = 'nav sn-nav';
   nav.setAttribute('aria-label', 'Main menu');
   nav.innerHTML =
-    '<button type="button" class="sn-item' + (cur === 'training' ? ' sn-cur' : '') + '" id="sn-b-training" aria-expanded="false" aria-controls="sn-p-training">Training <span class="sn-caret" aria-hidden="true">▾</span></button>' +
-    '<button type="button" class="sn-item' + (cur === 'results' ? ' sn-cur' : '') + '" id="sn-b-results" aria-expanded="false" aria-controls="sn-p-results">Results <span class="sn-caret" aria-hidden="true">▾</span></button>' +
-    '<a class="sn-link" href="/#about">About</a>' +
-    '<a class="sn-link' + (cur === 'availability' ? ' sn-cur' : '') + '" href="/availability/"' + (cur === 'availability' ? ' aria-current="page"' : '') + '>Availability</a>' +
-    '<button type="button" class="sn-item sn-find" id="sn-b-finder" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span class="sn-find-t">What do you need?</span></button>';
+    '<button type="button" class="sn-item' + (cur === 'training' ? ' sn-cur' : '') + '" id="sn-b-training" aria-expanded="false" aria-controls="sn-p-training">Training Programmes <span class="sn-caret" aria-hidden="true">▾</span></button>' +
+    '<button type="button" class="sn-item' + (cur === 'results' ? ' sn-cur' : '') + '" id="sn-b-results" aria-expanded="false" aria-controls="sn-p-results">Case Studies <span class="sn-caret" aria-hidden="true">▾</span></button>' +
+    '<button type="button" class="sn-item" id="sn-b-why" aria-expanded="false" aria-controls="sn-p-why">Why Faiyaz <span class="sn-caret" aria-hidden="true">▾</span></button>' +
+    '<a class="sn-link' + (cur === 'availability' ? ' sn-cur' : '') + '" href="/availability/"' + (cur === 'availability' ? ' aria-current="page"' : '') + '>Training Dates</a>' +
+    '<button type="button" class="sn-item sn-find" id="sn-b-finder" aria-haspopup="dialog" aria-label="What do you need? Search" title="What do you need?"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span class="sn-find-t">What do you need?</span></button>';
 
   /* Header call to action: Book a demo */
   var cta = header.querySelector('.top-cta');
@@ -89,7 +94,7 @@
     var demo = document.createElement('a');
     demo.className = 'btn btn-green';
     demo.href = '/copilot-basic-vs-premium/#demo';
-    demo.textContent = 'Book a demo';
+    demo.textContent = 'Free Consultation';
     if (btn) btn.replaceWith(demo); else cta.appendChild(demo);
   }
 
@@ -115,8 +120,16 @@
   drop.innerHTML = RESULTS.map(function (o) {
     return '<a class="sn-row" href="' + o.h + '"' + ext(o) + '><span><b>' + esc(o.t) + '</b><small>' + esc(o.s) + '</small></span><span class="sn-arrow" aria-hidden="true">→</span></a>';
   }).join('');
+  var whyDrop = document.createElement('div');
+  whyDrop.className = 'sn-panel sn-drop';
+  whyDrop.id = 'sn-p-why';
+  whyDrop.hidden = true;
+  whyDrop.innerHTML = WHY.map(function (o) {
+    return '<a class="sn-row" href="' + o.h + '"' + ext(o) + '><span><b>' + esc(o.t) + '</b><small>' + esc(o.s) + '</small></span><span class="sn-arrow" aria-hidden="true">→</span></a>';
+  }).join('');
   header.appendChild(mega);
   header.appendChild(drop);
+  header.appendChild(whyDrop);
 
   var dim = document.createElement('div');
   dim.className = 'sn-dim';
@@ -157,14 +170,15 @@
     }).join('');
   }
   mob.innerHTML =
-    '<button type="button" class="sn-acc" aria-expanded="true" aria-controls="sn-m-training">Training <span class="sn-caret" aria-hidden="true">▾</span></button>' +
+    '<button type="button" class="sn-acc" aria-expanded="true" aria-controls="sn-m-training">Training Programmes <span class="sn-caret" aria-hidden="true">▾</span></button>' +
     '<div class="sn-sub" id="sn-m-training">' + sub(PROGRAMMES.slice(0, 1), true) + sub(GUIDES.slice(0, 1)) + sub(PROGRAMMES.slice(1)) + sub(GUIDES.slice(1)) + '</div>' +
-    '<button type="button" class="sn-acc" aria-expanded="false" aria-controls="sn-m-results">Results <span class="sn-caret" aria-hidden="true">▾</span></button>' +
+    '<button type="button" class="sn-acc" aria-expanded="false" aria-controls="sn-m-results">Case Studies <span class="sn-caret" aria-hidden="true">▾</span></button>' +
     '<div class="sn-sub" id="sn-m-results" hidden>' + sub(RESULTS) + '</div>' +
-    '<a class="sn-mlink" href="/#about">About</a>' +
-    '<a class="sn-mlink" href="/availability/">Availability</a>' +
+    '<button type="button" class="sn-acc" aria-expanded="false" aria-controls="sn-m-why">Why Faiyaz <span class="sn-caret" aria-hidden="true">▾</span></button>' +
+    '<div class="sn-sub" id="sn-m-why" hidden>' + sub(WHY) + '</div>' +
+    '<a class="sn-mlink" href="/availability/">Training Dates</a>' +
     '<button type="button" class="sn-acc sn-m-find">What do you need? <span aria-hidden="true">→</span></button>' +
-    '<div class="sn-mcta"><a class="sn-p" href="/copilot-basic-vs-premium/#demo">Book a free demo (HR and L&amp;D)</a><a class="sn-s" href="' + WA + '" target="_blank" rel="noopener">WhatsApp ' + PHONE + '</a></div>';
+    '<div class="sn-mcta"><a class="sn-p" href="/copilot-basic-vs-premium/#demo">Free 30-min Consultation</a><a class="sn-s" href="' + WA + '" target="_blank" rel="noopener">WhatsApp ' + PHONE + '</a></div>';
   document.body.appendChild(mob);
   mob.querySelectorAll('.sn-acc[aria-controls]').forEach(function (b) {
     b.addEventListener('click', function () {
@@ -175,19 +189,21 @@
   });
 
   /* ---------- Open and close ---------- */
-  var bT = document.getElementById('sn-b-training'), bR = document.getElementById('sn-b-results'), bF = document.getElementById('sn-b-finder');
+  var bT = document.getElementById('sn-b-training'), bR = document.getElementById('sn-b-results'), bF = document.getElementById('sn-b-finder'), bW = document.getElementById('sn-b-why');
   var openName = null, lastFocus = null;
   function closeAll(focusBack) {
-    mega.hidden = drop.hidden = finder.hidden = dim.hidden = true;
+    mega.hidden = drop.hidden = whyDrop.hidden = finder.hidden = dim.hidden = true;
     bT.setAttribute('aria-expanded', 'false');
     bR.setAttribute('aria-expanded', 'false');
+    bW.setAttribute('aria-expanded', 'false');
     if (openName === 'finder' && focusBack && lastFocus) lastFocus.focus();
     openName = null;
   }
-  function placeDrop() {
-    var hb = header.getBoundingClientRect(), bb = bR.getBoundingClientRect();
+  function placeDrop(btn, panel) {
+    btn = btn || bR; panel = panel || drop;
+    var hb = header.getBoundingClientRect(), bb = btn.getBoundingClientRect();
     var left = Math.min(Math.max(16, bb.left - hb.left - 12), hb.width - 416);
-    drop.style.left = Math.max(16, left) + 'px';
+    panel.style.left = Math.max(16, left) + 'px';
   }
   function open(name) {
     closeMobile();
@@ -197,6 +213,7 @@
     dim.hidden = false;
     if (name === 'training') { mega.hidden = false; bT.setAttribute('aria-expanded', 'true'); }
     if (name === 'results') { placeDrop(); drop.hidden = false; bR.setAttribute('aria-expanded', 'true'); }
+    if (name === 'why') { placeDrop(bW, whyDrop); whyDrop.hidden = false; bW.setAttribute('aria-expanded', 'true'); }
     if (name === 'finder') {
       lastFocus = document.activeElement;
       finder.hidden = false;
@@ -206,15 +223,16 @@
   }
   bT.addEventListener('click', function () { open('training'); });
   bR.addEventListener('click', function () { open('results'); });
+  bW.addEventListener('click', function () { open('why'); });
   bF.addEventListener('click', function () { open('finder'); });
   finder.querySelector('.sn-close').addEventListener('click', function () { closeAll(true); });
   dim.addEventListener('click', function () { closeAll(false); });
-  [mega, drop, finder].forEach(function (p) {
+  [mega, drop, whyDrop, finder].forEach(function (p) {
     p.addEventListener('click', function (e) { if (e.target.closest('a')) closeAll(false); });
   });
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') {
-      if (openName) { var b = openName === 'training' ? bT : openName === 'results' ? bR : null; closeAll(true); if (b) b.focus(); }
+      if (openName) { var b = openName === 'training' ? bT : openName === 'results' ? bR : openName === 'why' ? bW : null; closeAll(true); if (b) b.focus(); }
       if (!mob.hidden) { closeMobile(); burger.focus(); }
     }
     if (e.key === 'Tab' && openName === 'finder') {
@@ -227,7 +245,7 @@
   /* Desktop: open dropdowns on hover too */
   if (window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
     var timer;
-    [[bT, mega, 'training'], [bR, drop, 'results']].forEach(function (x) {
+    [[bT, mega, 'training'], [bR, drop, 'results'], [bW, whyDrop, 'why']].forEach(function (x) {
       var b = x[0], p = x[1], n = x[2];
       function enter() { clearTimeout(timer); if (openName !== n && openName !== 'finder') { timer = setTimeout(function () { if (openName !== n) open(n); }, 120); } }
       function leave() { clearTimeout(timer); timer = setTimeout(function () { if (openName === n) closeAll(false); }, 260); }
@@ -257,7 +275,8 @@
   mob.addEventListener('click', function (e) { if (e.target.closest('a')) closeMobile(); });
   mob.querySelector('.sn-m-find').addEventListener('click', function () { closeMobile(); open('finder'); });
   window.addEventListener('resize', function () {
-    if (window.innerWidth > 900) closeMobile();
+    if (window.innerWidth > 1060) closeMobile();
     if (openName === 'results') placeDrop();
+    if (openName === 'why') placeDrop(bW, whyDrop);
   });
 })();

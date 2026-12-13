@@ -29,8 +29,11 @@
 .sn-nav .sn-item[aria-expanded="true"] .sn-caret{transform:rotate(180deg)}
 .sn-nav .sn-find{border:1.5px solid var(--sn-line);margin-left:6px}
 .sn-nav .sn-find svg{width:16px;height:16px}
-@media (max-width:1120px){.top .tel{display:none}}
-@media (max-width:1020px){.sn-nav .sn-find .sn-find-t{display:none}}
+.top .tel{display:none}
+@media (max-width:1300px){.sn-nav .sn-find .sn-find-t{display:none}}
+.sn-nav .sn-item,.sn-nav a.sn-link{padding:10px 8px}
+.sn-nav .sn-find .sn-find-t{display:none}
+@media (max-width:1180px){.sn-nav .sn-item,.sn-nav a.sn-link{font-size:14px}}
 
 /* Dim layer */
 .sn-dim{position:fixed;inset:0;background:rgba(15,34,51,.38);z-index:39}
@@ -92,8 +95,8 @@
 .sn-mcta a{text-align:center;font-weight:700;font-size:16px;padding:15px;border-radius:999px}
 .sn-mcta .sn-p{background:var(--sn-green);color:var(--sn-on)}
 .sn-mcta .sn-s{border:2px solid var(--sn-ink)}
-@media (max-width:900px){.sn-burger{display:inline-grid;place-items:center}.top .top-cta .btn{display:none}.top .nav.sn-nav{display:none}}
-@media (min-width:901px){.sn-mobile{display:none!important}}
+@media (max-width:1060px){.sn-burger{display:inline-grid;place-items:center}.top .top-cta .btn{display:none}.top .nav.sn-nav{display:none}}
+@media (min-width:1061px){.sn-mobile{display:none!important}}
 
 /* Homepage teaser card (Programs section) */
 .sn-teaser{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center;background:#0F2233;color:#FFFFFF;border-radius:18px;padding:28px 32px;text-decoration:none}
