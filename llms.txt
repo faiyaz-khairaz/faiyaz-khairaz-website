@@ -1,6 +1,6 @@
 # Faiyaz M Khairaz
 
-> Microsoft Certified Trainer and Freelance AI Trainer based in Mumbai, India. 23+ years of corporate training (since 2003), 83,000+ professionals trained at 160+ organisations across 20 industries, and 1,600+ Google reviews. Trains corporate teams in Microsoft Copilot (Basic and Premium licences), Claude, Advanced Excel and Power BI, with every program customised to the client's own data and work.
+> Microsoft Certified Trainer and Freelance AI Trainer based in Mumbai, India. 23+ years of corporate training (since 2003), 92,000+ professionals trained at 500+ companies across 20 industries (including Nifty 100 companies, PwC, Deloitte and KPMG), and 1,600+ Google reviews. Certified in Google Workspace with Gemini, Microsoft AI Transformation Leader, Data Analyst Associate (Power BI) and Excel Expert. Trains corporate teams in Microsoft Copilot (Basic and Premium licences), Claude, Google Gemini, Advanced Excel and Power BI, with every program customised to the client's own data and work.
 
 Certifications: Microsoft Certified Trainer; Microsoft Certified: AI Transformation Leader; Microsoft Certified: AI Business Professional; Microsoft Certified: Data Analyst Associate (Power BI); Microsoft Office Specialist: Excel Expert and Excel Associate. Has completed Anthropic's courses on Claude Code, the Claude API and the Model Context Protocol. Visiting faculty at St. Xavier's College, Mumbai.
 

@@ -9,7 +9,7 @@
     id: 'why-faiyaz-ai-2026-12',                // change the id to show a new message to everyone again
     text: 'AI training your team will use on Monday morning.',
     link: '/why-faiyaz-ai-trainer/',
-    linkText: 'Watch the 90-second film →',
+    linkText: 'Watch the 2-minute film →',
     hideOn: '/why-faiyaz-ai-trainer/'             // no bar on the page it points to
   };
   var IMG = { copilot: '/assets/img/copilot-logo.png', featured: '/assets/img/copilot-basic-vs-premium.jpg' };
@@ -20,6 +20,7 @@
   var PROGRAMMES = [
     { t: 'Microsoft Copilot', s: 'Basic and Premium licences', h: '/#programs', ic: '<img src="' + IMG.copilot + '" alt="">', bg: 'var(--sn-tb)', hl: true },
     { t: 'Claude AI', s: 'Role-based for HR and Finance', h: '/#programs', ic: 'Cl', bg: '#FBEDE6', fg: '#B4532A' },
+    { t: 'Google Gemini', s: 'Google Workspace with Gemini', h: '/#programs', ic: 'G', bg: 'var(--sn-tb)', fg: 'var(--sn-blue)' },
     { t: 'Advanced Excel & Dashboards', s: 'Formulas to dashboards, VBA add-on', h: '/#programs', ic: 'X', bg: 'var(--sn-tg)', fg: 'var(--sn-green)' },
     { t: 'Power BI in five levels', s: 'From Power Query to Power BI Service', h: '/#programs', ic: 'BI', bg: 'var(--sn-tgold)', fg: '#7A5B00' }
   ];
@@ -32,20 +33,21 @@
   var RESULTS = [
     { t: 'All case studies', s: 'Copilot, Claude and Power BI', h: '/case-studies/' },
     { t: 'Videos from sessions', s: 'Workshops and short lessons', h: '/#videos' },
-    { t: 'Clients', s: '160+ organisations, 20 industries', h: '/#clients' },
+    { t: 'Clients', s: '500+ companies, 20 industries', h: '/#clients' },
     { t: 'Google reviews', s: '1,600+ reviews', h: REVIEWS, ext: true }
   ];
   var WHY = [
     { t: 'Why Faiyaz for AI', s: 'Copilot, Claude & Gemini · 2-min film', h: '/why-faiyaz-ai-trainer/' },
     { t: 'Why Faiyaz for Analytics', s: 'Advanced Excel & Power BI · 90-sec film', h: '/why-faiyaz-analytics-trainer/' },
     { t: 'Meet Faiyaz', s: '23+ years of corporate training', h: '/#about' },
-    { t: 'Certifications', s: 'Microsoft and Anthropic Academy', h: '/#certified' },
+    { t: 'Certifications', s: 'Microsoft, Anthropic Academy and Google', h: '/#certified' },
     { t: "Visiting Faculty, St. Xavier's", s: 'Xavier Institute of Communications', h: '/#certified' },
     { t: 'Ways to train', s: 'Onsite workshops or classroom in Mumbai', h: '/#ways' }
   ];
   var FINDER = [
     { t: 'I need Copilot training', s: 'Basic, Premium or a mix', h: '/copilot-basic-vs-premium/', ic: '<img src="' + IMG.copilot + '" alt="">', bg: 'var(--sn-tb)' },
-    { t: 'I need Excel or Power BI', s: 'From formulas to dashboards', h: '/#programs', ic: 'X', bg: 'var(--sn-tg)', fg: 'var(--sn-green)' },
+    { t: 'I need Claude or Gemini training', s: 'Customised to your team', h: '/why-faiyaz-ai-trainer/', ic: 'AI', bg: '#FBEDE6', fg: '#B4532A' },
+    { t: 'I need Excel or Power BI', s: 'From formulas to dashboards', h: '/why-faiyaz-analytics-trainer/', ic: 'X', bg: 'var(--sn-tg)', fg: 'var(--sn-green)' },
     { t: 'I want to see case studies', s: 'Real client results', h: '/case-studies/', ic: '★', bg: 'var(--sn-tgold)', fg: '#7A5B00' },
     { t: 'I want to check dates', s: 'Live training calendar', h: '/availability/', ic: '31', bg: 'var(--sn-tb)', fg: 'var(--sn-blue)' }
   ];
