@@ -422,8 +422,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
 @media (max-width:600px){.li-grid{grid-template-columns:1fr}.li-ph img{width:120px;height:120px}.li-btn{font-size:18px;padding:16px 20px;white-space:normal}}
 /* Case studies (homepage preview; full list in case-studies/) */
 .cs-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px}
+@media (min-width:1240px){.cs-cards{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}}
 .cs-card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}
 .cs-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px color-mix(in srgb,var(--ink) 12%,transparent)}
+.xlm{width:22px;height:22px;border-radius:6px;background:#E3F2E9;color:#107C41;display:inline-grid;place-items:center;font-size:11px;font-weight:800;margin-right:6px}
 .cs-card > img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
 .cs-card .in{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
 .cs-card .kind{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--green)}
@@ -449,8 +451,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
 @media (max-width:520px){.pbi-case{grid-template-columns:1fr}}
 </style>
 
-<link rel="stylesheet" href="/assets/nav/site-nav.css?v=20261214b">
-<script src="/assets/nav/site-nav.js?v=20261214b" defer></script>
+<link rel="stylesheet" href="/assets/nav/site-nav.css?v=20261214c">
+<script src="/assets/nav/site-nav.js?v=20261214c" defer></script>
 </head>
 <body>
 <header class="top">
@@ -620,7 +622,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
           <h3>Advanced Excel and Dashboards</h3>
           <p>From formulas and pivot tables to Power Query, Power Pivot and interactive dashboards that managers actually use. VBA macros available as an add-on.</p>
           <p class="cert-note">Microsoft Office Specialist: Excel Expert</p>
-          <p class="for"><strong>Delivered for</strong> PwC, Deloitte, KPMG, Axis Bank, Motilal Oswal</p>
+          <p class="for"><strong>Delivered for</strong> ICICI Prudential Life, PwC, Deloitte, KPMG, Axis Bank, Motilal Oswal</p>
+          <a class="sn-proglink" href="case-studies/excel-insurance-icici-prudential-claims.html">ICICI Prudential Life: Advanced Excel for Claims teams →</a>
         </article>
         <a class="sn-teaser" href="copilot-basic-vs-premium/">
           <div class="sn-tx">
@@ -832,10 +835,19 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
   <section id="case-studies">
     <div class="wrap">
       <div class="sec-head">
-        <h2>Copilot &amp; Claude Case Studies</h2>
-        <p class="lead">Real results from Microsoft Copilot and Claude training: teams in finance, energy, banking, mutual funds, manufacturing, infrastructure and supply chain putting AI to work on their own processes. Client names are shared only with their permission.</p>
+        <h2>Case Studies: AI, Power BI &amp; Advanced Excel</h2>
+        <p class="lead">Real results from Advanced Excel, Power BI, Microsoft Copilot and Claude training: teams in insurance, finance, energy, banking, mutual funds, manufacturing, infrastructure and shipping, working on their own processes. Client names are shared only with their permission.</p>
       </div>
       <div class="cs-cards">
+        <a class="cs-card" href="case-studies/excel-insurance-icici-prudential-claims.html">
+          <img decoding="async" loading="lazy" src="assets/case-studies/excel-insurance-icici-prudential-video.jpg" alt="" width="1280" height="720">
+          <div class="in">
+            <span class="kind"><b class="xlm" aria-hidden="true">X</b>Advanced Excel · Life Insurance</span>
+            <h3>Advanced Excel for the Claims teams at ICICI Prudential Life Insurance</h3>
+            <p>Advanced formulas, claims case studies and dashboards, hands-on across multiple batches.</p>
+            <div class="meta"><span>Multiple batches</span><span>Hands-on</span><span>Video</span><span class="go">Read case study →</span></div>
+          </div>
+        </a>
         <a class="cs-card" href="case-studies/ai-banking-singapore-bank-rmg-copilot-basic/">
           <img decoding="async" src="case-studies/ai-banking-singapore-bank-rmg-copilot-basic/cross-check-flow.jpg" alt="" width="1280" height="720">
           <div class="in">
@@ -888,6 +900,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
             <h3>AI training in action: Copilot and Claude for Anglo-Eastern Ship Management India</h3>
             <p>100% hands-on: real data, participants' own files, and dashboards created during the program.</p>
             <div class="meta"><span>Anglo-Eastern</span><span>Video</span><span class="go">Read case study →</span></div>
+          </div>
+        </a>
+        <a class="cs-card" href="case-studies/power-bi-manufacturing-bridgestone-claims-dashboards.html">
+          <img decoding="async" loading="lazy" src="assets/case-studies/power-bi-manufacturing-bridgestone-video.jpg" alt="" width="1280" height="720">
+          <div class="in">
+            <span class="kind"><b class="xlm" aria-hidden="true" style="background:#FBF2D3;color:#8A6400">BI</b>Power BI · Manufacturing</span>
+            <h3>Power BI for Bridgestone India: claims dashboards built in class</h3>
+            <p>The Claims &amp; Operations team built interactive claims, discount and trend dashboards on their own laptops.</p>
+            <div class="meta"><span>Bridgestone India</span><span>3 dashboards</span><span>Video</span><span class="go">Read case study →</span></div>
           </div>
         </a>
       </div>

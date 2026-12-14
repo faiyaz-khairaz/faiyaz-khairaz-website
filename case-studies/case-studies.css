@@ -201,3 +201,6 @@ footer a{color:var(--band-ink)}
 @media (max-width:520px){.float .fl small{display:none}}
 .kind-bi{color:var(--gold)!important}
 .bi-mini{width:20px;height:20px;border-radius:5px;background:var(--tint-gold);color:var(--gold);display:inline-grid;place-items:center;font-size:9px;font-weight:800;letter-spacing:0}
+
+.kind-xl{color:#107C41!important}
+.xl-mini{width:20px;height:20px;border-radius:5px;background:#E3F2E9;color:#107C41;display:inline-grid;place-items:center;font-size:10px;font-weight:800;letter-spacing:0}
