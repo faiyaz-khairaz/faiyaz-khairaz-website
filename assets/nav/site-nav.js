@@ -36,7 +36,8 @@
     { t: 'Google reviews', s: '1,600+ reviews', h: REVIEWS, ext: true }
   ];
   var WHY = [
-    { t: 'Why Faiyaz for AI', s: '90-sec film: domain first, AI second', h: '/why-faiyaz-ai-trainer/' },
+    { t: 'Why Faiyaz for AI', s: 'Copilot, Claude & Gemini · 2-min film', h: '/why-faiyaz-ai-trainer/' },
+    { t: 'Why Faiyaz for Analytics', s: 'Advanced Excel & Power BI · 90-sec film', h: '/why-faiyaz-analytics-trainer/' },
     { t: 'Meet Faiyaz', s: '23+ years of corporate training', h: '/#about' },
     { t: 'Certifications', s: 'Microsoft and Anthropic Academy', h: '/#certified' },
     { t: "Visiting Faculty, St. Xavier's", s: 'Xavier Institute of Communications', h: '/#certified' },
