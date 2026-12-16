@@ -6,11 +6,11 @@
 
   /* ---------- Settings ---------- */
   var BAR = {
-    id: 'why-faiyaz-ai-2026-12',                // change the id to show a new message to everyone again
-    text: 'AI training your team will use on Monday morning.',
-    link: '/why-faiyaz-ai-trainer/',
-    linkText: 'Watch the 2-minute film →',
-    hideOn: '/why-faiyaz-ai-trainer/'             // no bar on the page it points to
+    id: 'why-faiyaz-2026-12-16',                // change the id to show a new message to everyone again
+    text: 'Same AI. Different foundation.',
+    link: '/why-faiyaz/',
+    linkText: 'See why →',
+    hideOn: '/why-faiyaz/'                        // no bar on the page it points to
   };
   var IMG = { copilot: '/assets/img/copilot-logo.png', featured: '/assets/img/copilot-basic-vs-premium.jpg' };
   var PHONE = '+91 98190 06132', TEL = 'tel:+919819006132';
@@ -32,10 +32,11 @@
   var RESULTS = [
     { t: 'All case studies', s: 'Copilot, Claude, Power BI and Excel', h: '/case-studies/' },
     { t: 'Videos from sessions', s: 'Workshops and short lessons', h: '/#videos' },
-    { t: 'Clients', s: '500+ companies, 20 industries', h: '/#clients' },
+    { t: 'Clients', s: '500+ companies, 20+ industries', h: '/#clients' },
     { t: 'Google reviews', s: '1,600+ reviews', h: REVIEWS, ext: true }
   ];
   var WHY = [
+    { t: 'Why Faiyaz: the full picture', s: '23 years, 20+ industries, under the AI', h: '/why-faiyaz/', tag: 'NEW' },
     { t: 'Why Faiyaz for AI', s: 'Copilot, Claude & Gemini · 2-min film', h: '/why-faiyaz-ai-trainer/' },
     { t: 'Why Faiyaz for Analytics', s: 'Advanced Excel & Power BI · 90-sec film', h: '/why-faiyaz-analytics-trainer/' },
     { t: 'Meet Faiyaz', s: '23+ years of corporate training', h: '/#about' },
@@ -129,7 +130,7 @@
   whyDrop.id = 'sn-p-why';
   whyDrop.hidden = true;
   whyDrop.innerHTML = WHY.map(function (o) {
-    return '<a class="sn-row" href="' + o.h + '"' + ext(o) + '><span><b>' + esc(o.t) + '</b><small>' + esc(o.s) + '</small></span><span class="sn-arrow" aria-hidden="true">→</span></a>';
+    return '<a class="sn-row" href="' + o.h + '"' + ext(o) + (o.tag ? ' style="background:#FAEEDA;border-radius:10px"' : '') + '><span><b>' + esc(o.t) + (o.tag ? ' <span class="sn-tag">' + o.tag + '</span>' : '') + '</b><small>' + esc(o.s) + '</small></span><span class="sn-arrow" aria-hidden="true">→</span></a>';
   }).join('');
   header.appendChild(mega);
   header.appendChild(drop);
