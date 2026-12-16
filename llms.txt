@@ -1,6 +1,6 @@
 # Faiyaz M Khairaz
 
-> Microsoft Certified Trainer and Freelance AI Trainer based in Mumbai, India. 23+ years of corporate training (since 2003), 92,000+ professionals trained at 500+ companies across 20 industries (including Nifty 100 companies, PwC, Deloitte and KPMG), and 1,600+ Google reviews. Certified in Google Workspace with Gemini, Microsoft AI Transformation Leader, Data Analyst Associate (Power BI) and Excel Expert. Trains corporate teams in Microsoft Copilot (Basic and Premium licences), Claude, Google Gemini, Advanced Excel and Power BI, with every program customised to the client's own data and work.
+> Microsoft Certified Trainer and Freelance AI Trainer based in Mumbai, India. 23+ years of corporate training (since 2003), 92,000+ professionals trained at 500+ companies across 20 industries (including Nifty 100 companies, PwC, Deloitte and KPMG), and 1,600+ Google reviews. Certified in Google Workspace with Gemini, Microsoft AI Transformation Leader, Data Analyst Associate (Power BI) and Excel Expert. Trains corporate teams in Microsoft Copilot (Copilot Chat / Basic Licence and Premium licences), Claude, Google Gemini, Advanced Excel and Power BI, with every program customised to the client's own data and work.
 
 Certifications: Microsoft Certified Trainer; Microsoft Certified: AI Transformation Leader; Microsoft Certified: AI Business Professional; Microsoft Certified: Data Analyst Associate (Power BI); Microsoft Office Specialist: Excel Expert and Excel Associate. Has completed Anthropic's courses on Claude Code, the Claude API and the Model Context Protocol. Visiting faculty at St. Xavier's College, Mumbai.
 
@@ -14,7 +14,7 @@ All programs are customised to the client's own data and requirements; outlines 
 
 ### [AI at Work](https://faiyazkhairaz.com/programs/ai-at-work/)
 
-Corporate AI training for Microsoft Copilot (Basic and Premium licences), Claude, Google Gemini and ChatGPT. Hands-on programs customised to your team's data, onsite in India or live online.
+Corporate AI training for Microsoft Copilot (Copilot Chat / Basic Licence and Premium licences), Claude, Google Gemini and ChatGPT. Hands-on programs customised to your team's data, onsite in India or live online.
 
 - [Copilot Chat – Basic licence](https://faiyazkhairaz.com/programs/ai-at-work/copilot-chat-basic-licence/): Get real work done with the Copilot your team already has, at no extra licence cost. Basic licence; duration: Half day or full day.
 - [Microsoft 365 Copilot – Premium licence](https://faiyazkhairaz.com/programs/ai-at-work/microsoft-365-copilot-premium/): Copilot inside Word, Excel, PowerPoint, Outlook and Teams, working on your own files, mail and meetings. Premium licence; duration: Half day or full day.
@@ -57,7 +57,7 @@ Corporate PowerPoint training: Intermediate and Advanced PowerPoint, plus PowerP
 
 ## Guides
 
-- [Copilot Basic vs Premium](https://faiyazkhairaz.com/copilot-basic-vs-premium/): what Microsoft Copilot can do on the Basic licence (Copilot Chat, included with Microsoft 365) and what the Premium licence adds, with a 90-second explainer video and a free 30-minute demo for HR and L&D teams.
+- [Copilot Chat (Basic Licence) vs Premium](https://faiyazkhairaz.com/copilot-basic-vs-premium/): what Microsoft Copilot can do on the Basic licence (Copilot Chat, included with Microsoft 365) and what the Premium licence adds, with a 90-second explainer video and a free 30-minute demo for HR and L&D teams.
 
 ## Case studies
 
@@ -65,7 +65,7 @@ Corporate PowerPoint training: Intermediate and Advanced PowerPoint, plus PowerP
 - [Why Faiyaz: same AI, different foundation](https://faiyazkhairaz.com/why-faiyaz/): the overview page. The same Copilot, Claude and Gemini skills, built on 23 years of domain knowledge across 20+ industries, 500+ companies and the Finance, MIS, HR, Sales and Risk teams inside them.
 - [Why Faiyaz for your AI programme](https://faiyazkhairaz.com/why-faiyaz-ai-trainer/): 2-minute film and summary of how Faiyaz M Khairaz, Freelance AI Trainer, combines 23 years of Excel, Power Query, Power BI and finance training with Microsoft Copilot, Claude and Google Gemini, certified by Microsoft, Anthropic Academy and Google.
 - [Why Faiyaz for analytics](https://faiyazkhairaz.com/why-faiyaz-analytics-trainer/): 90-second film on customised Advanced Excel, Power Query and Power BI training by Faiyaz M Khairaz, Microsoft Certified Trainer, for Nifty 100 companies, PwC, Deloitte and KPMG.
-- [Copilot Basic licence for a bank's Risk Management Group](https://faiyazkhairaz.com/case-studies/ai-banking-singapore-bank-rmg-copilot-basic/): hands-on Microsoft 365 Copilot Chat (Basic licence) workshop for the Risk Management Group of a leading Singaporean bank in Chennai: document cross-checks, validations, HOLD controls, prompt-library Skills and agent blueprints across seven Risk workflows.
+- [Copilot Basic Licence / Copilot Chat for a bank's Risk Management Group](https://faiyazkhairaz.com/case-studies/ai-banking-singapore-bank-rmg-copilot-basic/): hands-on Microsoft 365 Copilot Basic Licence / Copilot Chat workshop for the Risk Management Group of a leading Singaporean bank in Chennai: document cross-checks, validations, HOLD controls, prompt-library Skills and agent blueprints across seven Risk workflows.
 - [Claude for Finance: Acceldata](https://faiyazkhairaz.com/case-studies/ai-finance-acceldata-claude/): 2-day Claude AI workshop for the Acceldata Finance team in Bengaluru, teaching business flows rather than just prompts: reconciliation, Skills, Maker–Checker agents with human approval, and a live 3D Collections Command Center (all numbers are fictitious sample data).
 - [Microsoft 365 Copilot Premium training for Mahanagar Gas](https://faiyazkhairaz.com/case-studies/ai-energy-mahanagar-gas-copilot-premium.html): hands-on Copilot Premium workshop for a city gas distribution company; participants ran prompts, built an interactive dashboard, created Skills and built Agents that use Skills.
 - [Microsoft Copilot training for Margdarshak Infra](https://faiyazkhairaz.com/case-studies/ai-infrastructure-margdarshak-infra-copilot.html): one-day, hands-on Copilot program on the Basic licence for a toll-plaza O&M operator; the team built a management risk dashboard with Copilot.

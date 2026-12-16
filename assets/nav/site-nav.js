@@ -24,7 +24,7 @@
     { t: 'PowerPoint', s: 'Business decks, plus PowerPoint with AI', h: '/programs/powerpoint/', ic: '<img src="/assets/img/powerpoint-logo.png" alt="">', bg: '#FDEEE4' }
   ];
   var GUIDES = [
-    { t: 'Copilot Basic vs Premium', s: 'What your team already has', h: '/copilot-basic-vs-premium/', tag: 'NEW' },
+    { t: 'Copilot Chat (Basic Licence) vs Premium', s: 'What your team already has', h: '/copilot-basic-vs-premium/', tag: 'NEW' },
     { t: 'Ways to train', s: 'Corporate workshops or classroom in Mumbai', h: '/#ways' },
     { t: 'Free demo for HR & L&D', s: '30 minutes, up to 3 people', h: '/copilot-basic-vs-premium/#demo' },
     { t: 'Check training dates', s: 'Live availability calendar', h: '/availability/' }
@@ -116,7 +116,7 @@
       return '<a class="sn-row" href="' + o.h + '"><span><b>' + esc(o.t) + (o.tag ? ' <span class="sn-tag">' + o.tag + '</span>' : '') + '</b><small>' + esc(o.s) + '</small></span></a>';
     }).join('') + '</div>' +
     '<a class="sn-feat" href="/copilot-basic-vs-premium/#video"><span class="sn-thumb"><img src="' + IMG.featured + '" alt="" loading="lazy" width="1600" height="900"><span class="sn-play" aria-hidden="true"></span></span>' +
-    '<span class="sn-k">FEATURED VIDEO</span><b>Copilot Basic or Premium? Watch the 90-second explainer</b><span class="sn-go">See the difference →</span></a>';
+    '<span class="sn-k">FEATURED VIDEO</span><b>Copilot Chat (Basic Licence) or Premium? Watch the 90-second explainer</b><span class="sn-go">See the difference →</span></a>';
 
   var drop = document.createElement('div');
   drop.className = 'sn-panel sn-drop';
