@@ -8,10 +8,52 @@ Delivers onsite across India and internationally, or live online. Signs NDAs and
 
 ## Training programs
 
-- [Microsoft Copilot training](https://faiyazkhairaz.com/#programs): Copilot Chat (Basic licence, included with Microsoft 365, with Enterprise Data Protection) and Microsoft 365 Copilot (Premium) across Word, Excel, PowerPoint, Outlook and Teams; Search vs Chat, Notebooks, agents, Deep Reasoning; a separate track for top management.
-- [Claude for business teams](https://faiyazkhairaz.com/#programs): Claude for research, analysis, writing, reports and documents; role-based programs for HR and Finance.
-- [Advanced Excel and Dashboards](https://faiyazkhairaz.com/#programs): formulas, pivot tables, Power Query, Power Pivot, interactive dashboards, VBA macros.
-- [Power BI in five levels](https://faiyazkhairaz.com/#programs): Power Query, Data Modeling, Data Visualization, DAX Essentials, Advanced DAX and Power BI Service.
+All programs are customised to the client's own data and requirements; outlines are a starting point. Delivered onsite in India and abroad, or live online. No public price list: enquire for a quote.
+
+- [All training programs](https://faiyazkhairaz.com/programs/): brochure home with four topics, and [the full list of 23 programs](https://faiyazkhairaz.com/programs/all/).
+
+### [AI at Work](https://faiyazkhairaz.com/programs/ai-at-work/)
+
+Corporate AI training for Microsoft Copilot (Basic and Premium licences), Claude, Google Gemini and ChatGPT. Hands-on programs customised to your team's data, onsite in India or live online.
+
+- [Copilot Chat – Basic licence](https://faiyazkhairaz.com/programs/ai-at-work/copilot-chat-basic-licence/): Get real work done with the Copilot your team already has, at no extra licence cost. Basic licence; duration: Half day or full day.
+- [Microsoft 365 Copilot – Premium licence](https://faiyazkhairaz.com/programs/ai-at-work/microsoft-365-copilot-premium/): Copilot inside Word, Excel, PowerPoint, Outlook and Teams, working on your own files, mail and meetings. Premium licence; duration: Half day or full day.
+- [AI for Productivity](https://faiyazkhairaz.com/programs/ai-at-work/ai-for-productivity/): Tool-neutral prompting and workflows for ChatGPT, Claude, Copilot or Gemini. Any AI tool; duration: tailored to your requirement.
+- [Google Workspace with Gemini](https://faiyazkhairaz.com/programs/ai-at-work/google-workspace-with-gemini/): Gemini in Gmail, Docs, Sheets, Slides and Meet, plus NotebookLM. Google Workspace; duration: tailored to your requirement.
+- [Claude for Business Teams](https://faiyazkhairaz.com/programs/ai-at-work/claude-for-business-teams/): Course content curated around one team’s real work: Finance, HR, Operations and more. Curated per team; duration: tailored to your requirement.
+
+### [Excel](https://faiyazkhairaz.com/programs/excel/)
+
+Corporate Excel training in five levels and seven courses: Intermediate Excel, Advanced Excel, Excel 365 Formulas, Advanced Excel & Dashboards, Power Query, Power Pivot & DAX and VBA Macros, plus Excel with Copilot and Excel with AI. Customised to your own reports.
+
+- [Intermediate Excel](https://faiyazkhairaz.com/programs/excel/intermediate-excel/): For data-entry users: formulas, validation, pivot tables and charts. Level 1; duration: 2 days.
+- [Advanced Excel](https://faiyazkhairaz.com/programs/excel/advanced-excel/): Lookups, logic, tables, pivots, macros and Excel 365 tools. Level 2; duration: 2 days.
+- [Excel 365 Formulas](https://faiyazkhairaz.com/programs/excel/excel-365-formulas/): XLOOKUP, FILTER, LET, LAMBDA and dynamic arrays. Level 2; duration: 2 days.
+- [Advanced Excel & Dashboards](https://faiyazkhairaz.com/programs/excel/excel-dashboards/): Interactive dashboards with advanced charts, form controls and dynamic ranges. Level 3; duration: 3 days.
+- [Power Query in Excel](https://faiyazkhairaz.com/programs/excel/power-query-excel/): Connect, clean and combine data once, then refresh in one click. Level 4; duration: 3 days.
+- [Power Pivot & DAX](https://faiyazkhairaz.com/programs/excel/power-pivot-dax/): Data models, relationships and DAX time intelligence in Excel. Level 4; duration: 3 days.
+- [VBA Macros](https://faiyazkhairaz.com/programs/excel/vba-macros/): Automate repetitive Excel work with recorded and hand-written macros. Level 5; duration: 3 days.
+- [Excel with Copilot](https://faiyazkhairaz.com/programs/excel/excel-with-copilot/): Analyse, clean and write formulas with Copilot in Excel. With AI; duration: tailored to your requirement.
+- [Excel with AI](https://faiyazkhairaz.com/programs/excel/excel-with-ai/): Use ChatGPT, Copilot or Claude to speed up Excel work. With AI; duration: tailored to your requirement.
+
+### [Power BI](https://faiyazkhairaz.com/programs/power-bi/)
+
+Corporate Power BI training in five levels, from Power Query and data modeling to DAX and Power BI Service, plus Power BI with AI. By a Microsoft Certified Data Analyst Associate.
+
+- [Power BI Level 1: Power Query](https://faiyazkhairaz.com/programs/power-bi/power-query/): Getting and cleaning data from any source. Level 1; duration: tailored to your requirement.
+- [Power BI Level 2: Data Modeling](https://faiyazkhairaz.com/programs/power-bi/data-modeling/): Relationships, star schema and a date table. Level 2; duration: tailored to your requirement.
+- [Power BI Level 3: Data Visualization](https://faiyazkhairaz.com/programs/power-bi/data-visualization/): Reports and dashboards managers read at a glance. Level 3; duration: tailored to your requirement.
+- [Power BI Level 4: DAX Essentials](https://faiyazkhairaz.com/programs/power-bi/dax-essentials/): Measures, CALCULATE, filter context and time intelligence. Level 4; duration: tailored to your requirement.
+- [Power BI Level 5: Advanced DAX & Power BI Service](https://faiyazkhairaz.com/programs/power-bi/advanced-dax-service/): Publishing, apps, scheduled refresh and row-level security. Level 5; duration: tailored to your requirement.
+- [Power BI with AI](https://faiyazkhairaz.com/programs/power-bi/power-bi-with-ai/): Copilot in Power BI, plus AI help to write DAX and design reports. With AI; duration: tailored to your requirement.
+
+### [PowerPoint](https://faiyazkhairaz.com/programs/powerpoint/)
+
+Corporate PowerPoint training: Intermediate and Advanced PowerPoint, plus PowerPoint with AI using Copilot, ChatGPT and Claude. Built on your company templates.
+
+- [Intermediate PowerPoint](https://faiyazkhairaz.com/programs/powerpoint/intermediate-powerpoint/): Masters, layouts, charts, SmartArt and co-authoring. Intermediate; duration: 1 day.
+- [Advanced PowerPoint](https://faiyazkhairaz.com/programs/powerpoint/advanced-powerpoint/): Interactive decks, linked Excel data, 3D models and kiosk mode. Advanced; duration: 1 day.
+- [PowerPoint with AI](https://faiyazkhairaz.com/programs/powerpoint/powerpoint-with-ai/): First drafts, redesigns and speaker notes with Copilot and other AI tools. With AI; duration: tailored to your requirement.
 
 ## Guides
 

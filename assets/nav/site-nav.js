@@ -18,11 +18,10 @@
   var REVIEWS = 'https://www.google.com/maps/place/IT+Corporate+Training+%E2%80%93+Advanced+Excel,+Copilot,+AI+%26+Power+BI+Corporate+Trainings+in+Mumbai/@19.0496683,72.8247554,17z/data=!3m1!4b1!4m6!3m5!1s0x3be7c946e0e1d905:0xac031917d67a620!8m2!3d19.0496683!4d72.8247554!16s%2Fg%2F11b6tr8rzf';
 
   var PROGRAMMES = [
-    { t: 'Microsoft Copilot', s: 'Basic and Premium licences', h: '/#programs', ic: '<img src="' + IMG.copilot + '" alt="">', bg: 'var(--sn-tb)', hl: true },
-    { t: 'Claude AI', s: 'Role-based for HR and Finance', h: '/#programs', ic: 'Cl', bg: '#FBEDE6', fg: '#B4532A' },
-    { t: 'Google Gemini', s: 'Google Workspace with Gemini', h: '/#programs', ic: 'G', bg: 'var(--sn-tb)', fg: 'var(--sn-blue)' },
-    { t: 'Advanced Excel & Dashboards', s: 'Formulas to dashboards, VBA add-on', h: '/#programs', ic: 'X', bg: 'var(--sn-tg)', fg: 'var(--sn-green)' },
-    { t: 'Power BI in five levels', s: 'From Power Query to Power BI Service', h: '/#programs', ic: 'BI', bg: 'var(--sn-tgold)', fg: '#7A5B00' }
+    { t: 'AI at Work', s: 'Copilot, Claude, Gemini and ChatGPT', h: '/programs/ai-at-work/', ic: '<img src="' + IMG.copilot + '" alt="">', bg: 'var(--sn-tb)', hl: true },
+    { t: 'Excel', s: 'Five levels, plus Excel with AI', h: '/programs/excel/', ic: '<img src="/assets/img/excel-logo.png" alt="">', bg: 'var(--sn-tg)' },
+    { t: 'Power BI', s: 'Five levels, plus Power BI with AI', h: '/programs/power-bi/', ic: '<img src="/assets/img/power-bi-logo.png" alt="">', bg: 'var(--sn-tgold)' },
+    { t: 'PowerPoint', s: 'Business decks, plus PowerPoint with AI', h: '/programs/powerpoint/', ic: '<img src="/assets/img/powerpoint-logo.png" alt="">', bg: '#FDEEE4' }
   ];
   var GUIDES = [
     { t: 'Copilot Basic vs Premium', s: 'What your team already has', h: '/copilot-basic-vs-premium/', tag: 'NEW' },
@@ -48,6 +47,7 @@
     { t: 'I need Copilot training', s: 'Basic, Premium or a mix', h: '/copilot-basic-vs-premium/', ic: '<img src="' + IMG.copilot + '" alt="">', bg: 'var(--sn-tb)' },
     { t: 'I need Claude or Gemini training', s: 'Customised to your team', h: '/why-faiyaz-ai-trainer/', ic: 'AI', bg: '#FBEDE6', fg: '#B4532A' },
     { t: 'I need Excel or Power BI', s: 'From formulas to dashboards', h: '/why-faiyaz-analytics-trainer/', ic: 'X', bg: 'var(--sn-tg)', fg: 'var(--sn-green)' },
+    { t: 'Show me all training programs', s: 'AI, Excel, Power BI and PowerPoint', h: '/programs/', ic: '<img src="/assets/img/excel-logo.png" alt="">', bg: 'var(--sn-tg)' },
     { t: 'I want to see case studies', s: 'Real client results', h: '/case-studies/', ic: '★', bg: 'var(--sn-tgold)', fg: '#7A5B00' },
     { t: 'I want to check dates', s: 'Live training calendar', h: '/availability/', ic: '31', bg: 'var(--sn-tb)', fg: 'var(--sn-blue)' }
   ];
@@ -81,7 +81,7 @@
   }
 
   /* ---------- Menu row ---------- */
-  var cur = path.indexOf('/copilot-basic-vs-premium') === 0 ? 'training' : path.indexOf('/case-studies') === 0 ? 'results' : path.indexOf('/availability') === 0 ? 'availability' : '';
+  var cur = (path.indexOf('/copilot-basic-vs-premium') === 0 || path.indexOf('/programs') === 0) ? 'training' : path.indexOf('/case-studies') === 0 ? 'results' : path.indexOf('/availability') === 0 ? 'availability' : '';
   nav.className = 'nav sn-nav';
   nav.setAttribute('aria-label', 'Main menu');
   nav.innerHTML =
@@ -110,7 +110,7 @@
   mega.innerHTML =
     '<div class="sn-col"><p class="sn-h">Programmes</p>' + PROGRAMMES.map(function (o) {
       return '<a class="sn-row' + (o.hl ? ' sn-hl' : '') + '" href="' + o.h + '">' + icon(o) + '<span><b>' + esc(o.t) + '</b><small>' + esc(o.s) + '</small></span></a>';
-    }).join('') + '</div>' +
+    }).join('') + '<a class="sn-all" href="/programs/">See all programs →</a><p class="sn-cust">✓ Every program is customised to your team\'s data</p></div>' +
     '<div class="sn-col"><p class="sn-h">Guides and formats</p>' + GUIDES.map(function (o) {
       return '<a class="sn-row" href="' + o.h + '"><span><b>' + esc(o.t) + (o.tag ? ' <span class="sn-tag">' + o.tag + '</span>' : '') + '</b><small>' + esc(o.s) + '</small></span></a>';
     }).join('') + '</div>' +
@@ -175,7 +175,7 @@
   }
   mob.innerHTML =
     '<button type="button" class="sn-acc" aria-expanded="true" aria-controls="sn-m-training">Training Programmes <span class="sn-caret" aria-hidden="true">▾</span></button>' +
-    '<div class="sn-sub" id="sn-m-training">' + sub(PROGRAMMES.slice(0, 1), true) + sub(GUIDES.slice(0, 1)) + sub(PROGRAMMES.slice(1)) + sub(GUIDES.slice(1)) + '</div>' +
+    '<div class="sn-sub" id="sn-m-training">' + sub(PROGRAMMES, true) + sub([{ t: 'See all programs →', h: '/programs/' }]) + sub(GUIDES) + '</div>' +
     '<button type="button" class="sn-acc" aria-expanded="false" aria-controls="sn-m-results">Case Studies <span class="sn-caret" aria-hidden="true">▾</span></button>' +
     '<div class="sn-sub" id="sn-m-results" hidden>' + sub(RESULTS) + '</div>' +
     '<button type="button" class="sn-acc" aria-expanded="false" aria-controls="sn-m-why">Why Faiyaz <span class="sn-caret" aria-hidden="true">▾</span></button>' +

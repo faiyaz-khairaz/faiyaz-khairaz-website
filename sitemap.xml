@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://faiyazkhairaz.com/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://faiyazkhairaz.com/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
   <url><loc>https://faiyazkhairaz.com/case-studies/</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://faiyazkhairaz.com/case-studies/ai-banking-copilot-enablement.html</loc><lastmod>2026-10-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://faiyazkhairaz.com/case-studies/ai-supply-chain-rk-foodland-copilot.html</loc><lastmod>2026-10-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -18,4 +18,33 @@
   <url><loc>https://faiyazkhairaz.com/why-faiyaz-ai-trainer/</loc><lastmod>2026-12-14</lastmod><priority>0.9</priority></url>
   <url><loc>https://faiyazkhairaz.com/why-faiyaz-analytics-trainer/</loc><lastmod>2026-12-14</lastmod><priority>0.9</priority></url>
   <url><loc>https://faiyazkhairaz.com/case-studies/excel-insurance-icici-prudential-claims.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://faiyazkhairaz.com/programs/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://faiyazkhairaz.com/programs/all/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://faiyazkhairaz.com/programs/ai-at-work/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://faiyazkhairaz.com/programs/excel/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://faiyazkhairaz.com/programs/power-bi/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://faiyazkhairaz.com/programs/powerpoint/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://faiyazkhairaz.com/programs/ai-at-work/copilot-chat-basic-licence/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://faiyazkhairaz.com/programs/ai-at-work/microsoft-365-copilot-premium/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://faiyazkhairaz.com/programs/ai-at-work/ai-for-productivity/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://faiyazkhairaz.com/programs/ai-at-work/google-workspace-with-gemini/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://faiyazkhairaz.com/programs/ai-at-work/claude-for-business-teams/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://faiyazkhairaz.com/programs/excel/intermediate-excel/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://faiyazkhairaz.com/programs/excel/advanced-excel/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://faiyazkhairaz.com/programs/excel/excel-365-formulas/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://faiyazkhairaz.com/programs/excel/excel-dashboards/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://faiyazkhairaz.com/programs/excel/power-query-excel/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://faiyazkhairaz.com/programs/excel/power-pivot-dax/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://faiyazkhairaz.com/programs/excel/vba-macros/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://faiyazkhairaz.com/programs/excel/excel-with-copilot/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://faiyazkhairaz.com/programs/excel/excel-with-ai/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://faiyazkhairaz.com/programs/power-bi/power-query/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://faiyazkhairaz.com/programs/power-bi/data-modeling/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://faiyazkhairaz.com/programs/power-bi/data-visualization/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://faiyazkhairaz.com/programs/power-bi/dax-essentials/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://faiyazkhairaz.com/programs/power-bi/advanced-dax-service/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://faiyazkhairaz.com/programs/power-bi/power-bi-with-ai/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://faiyazkhairaz.com/programs/powerpoint/intermediate-powerpoint/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://faiyazkhairaz.com/programs/powerpoint/advanced-powerpoint/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://faiyazkhairaz.com/programs/powerpoint/powerpoint-with-ai/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
