@@ -45,7 +45,7 @@
     { t: 'Ways to train', s: 'Onsite workshops or classroom in Mumbai', h: '/#ways' }
   ];
   var FINDER = [
-    { t: 'I need Copilot training', s: 'Basic, Premium or a mix', h: '/copilot-basic-vs-premium/', ic: '<img src="' + IMG.copilot + '" alt="">', bg: 'var(--sn-tb)' },
+    { t: 'I need Copilot training', s: 'Basic licence, Premium or a mix', h: '/copilot-basic-vs-premium/', ic: '<img src="' + IMG.copilot + '" alt="">', bg: 'var(--sn-tb)' },
     { t: 'I need Claude or Gemini training', s: 'Customised to your team', h: '/why-faiyaz-ai-trainer/', ic: 'AI', bg: '#FBEDE6', fg: '#B4532A' },
     { t: 'I need Excel or Power BI', s: 'From formulas to dashboards', h: '/why-faiyaz-analytics-trainer/', ic: 'X', bg: 'var(--sn-tg)', fg: 'var(--sn-green)' },
     { t: 'Show me all training programs', s: 'AI, Excel, Power BI and PowerPoint', h: '/programs/', ic: '<img src="/assets/img/excel-logo.png" alt="">', bg: 'var(--sn-tg)' },
