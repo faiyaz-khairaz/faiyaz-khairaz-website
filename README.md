@@ -19,6 +19,7 @@ A single-page site: plain HTML, CSS and JavaScript, plus one PHP file for the en
 | `availability/` | Training availability page: embedded Google Calendar plus a note asking clients to check with us before confirming a date |
 | `case-studies/ai-mutual-fund-equirus-copilot-basic-licence/` | Equirus Wealth Copilot (basic licence) case study in its own folder: page, video, poster, explainer images and participant dashboards |
 | `case-studies/ai-finance-acceldata-claude/` | Claude for Finance (Acceldata) case study in its own folder: page, video, poster, photos, and `command-center/`, the live 3D Collections Command Center built with Claude (sample data). The homepage and the case studies list show it in a "spotlight" banner |
+| `shipping-maritime/` | Shipping & Maritime industry page: Anglo-Eastern case study, SIRE video, use cases by team, programs and shipping clients. Linked from the menu (Case Studies), the homepage client list, the case studies page and the Anglo-Eastern case study |
 | `assets/case-studies/` | Photos and video covers used by the case studies |
 
 ## Publishing

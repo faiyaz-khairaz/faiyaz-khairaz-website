@@ -59,6 +59,10 @@ Corporate PowerPoint training: Intermediate and Advanced PowerPoint, plus PowerP
 
 - [Copilot Chat (Basic Licence) vs Premium](https://faiyazkhairaz.com/copilot-basic-vs-premium/): what Microsoft Copilot can do on the Basic licence (Copilot Chat, included with Microsoft 365) and what the Premium licence adds, with a 90-second explainer video and a free 30-minute demo for HR and L&D teams.
 
+## Industries
+
+- [Shipping & maritime](https://faiyazkhairaz.com/shipping-maritime/): customised, hands-on Microsoft Copilot, Claude, Advanced Excel and Power BI training for ship management, crewing, vetting, technical, finance and commercial shore teams; clients include Scorpio Marine and Anglo-Eastern.
+
 ## Case studies
 
 - [Advanced Excel for ICICI Prudential Life Insurance](https://faiyazkhairaz.com/case-studies/excel-insurance-icici-prudential-claims.html): hands-on Advanced Excel training for the Claims teams across multiple batches: formulas, claims case studies and dashboards.

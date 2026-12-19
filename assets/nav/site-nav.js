@@ -31,6 +31,7 @@
   ];
   var RESULTS = [
     { t: 'All case studies', s: 'Copilot, Claude, Power BI and Excel', h: '/case-studies/' },
+    { t: 'Shipping & maritime', s: 'AI and data training for marine teams', h: '/shipping-maritime/', tag: 'NEW' },
     { t: 'Videos from sessions', s: 'Workshops and short lessons', h: '/#videos' },
     { t: 'Clients', s: '500+ companies, 20+ industries', h: '/#clients' },
     { t: 'Google reviews', s: '1,600+ reviews', h: REVIEWS, ext: true }
@@ -82,7 +83,7 @@
   }
 
   /* ---------- Menu row ---------- */
-  var cur = (path.indexOf('/copilot-basic-vs-premium') === 0 || path.indexOf('/programs') === 0) ? 'training' : path.indexOf('/case-studies') === 0 ? 'results' : path.indexOf('/availability') === 0 ? 'availability' : '';
+  var cur = (path.indexOf('/copilot-basic-vs-premium') === 0 || path.indexOf('/programs') === 0) ? 'training' : (path.indexOf('/case-studies') === 0 || path.indexOf('/shipping-maritime') === 0) ? 'results' : path.indexOf('/availability') === 0 ? 'availability' : '';
   nav.className = 'nav sn-nav';
   nav.setAttribute('aria-label', 'Main menu');
   nav.innerHTML =
